@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-28 13:42 UTC",
-  "fingerprint": "2df865dad3f172736acadcdfe71d0730",
+  "updated_at": "2026-11-28 21:22 UTC",
+  "fingerprint": "28a713fc033c4155ba3c04f7c77fc74f",
   "total": 1904,
-  "working": 1727,
-  "in_grace_period": 18,
-  "dead": 177,
-  "hd_channels": 688,
+  "working": 1726,
+  "in_grace_period": 20,
+  "dead": 178,
+  "hd_channels": 686,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 106,
-      "working": 93,
-      "hd": 47
+      "working": 91,
+      "hd": 46
     },
     "Bhojpuri": {
       "total": 33,
@@ -29,18 +29,18 @@
     },
     "English": {
       "total": 143,
-      "working": 131,
-      "hd": 56
+      "working": 130,
+      "hd": 54
     },
     "Gujarati": {
       "total": 48,
       "working": 46,
-      "hd": 19
+      "hd": 20
     },
     "Hindi": {
       "total": 745,
       "working": 676,
-      "hd": 246
+      "hd": 245
     },
     "Kannada": {
       "total": 72,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 149,
-      "working": 133,
-      "hd": 56
+      "working": 134,
+      "hd": 57
     },
     "Marathi": {
       "total": 46,
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 167,
-      "working": 149,
+      "working": 150,
       "hd": 73
     },
     "Telugu": {
@@ -227,6 +227,11 @@
     {
       "name": "Chintpurni Live (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCHINTPURNILIVE/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Colors Bangla (1080p)",
+      "url": "http://103.16.24.4:8083/12.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -525,11 +530,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Kerala Today TV (1080p)",
-      "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
@@ -648,11 +648,6 @@
       "name": "NK TV Bangla (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/nkbangla/nkbangla/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "OM TV (576p)",
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Peace of Mind TV (576p)",
@@ -815,6 +810,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sony Sports Ten 2 (1080p)",
+      "url": "http://103.16.24.4:8083/6.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
@@ -933,6 +933,11 @@
       "name": "YRF Music (1080p)",
       "url": "https://d14c63magvk61v.cloudfront.net/strm/channels/yrfmusic/master.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Zee Bangla (1080p)",
+      "url": "http://103.16.24.4:8083/10.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Zee Bharat (576p)",
