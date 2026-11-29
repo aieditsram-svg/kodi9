@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-28 21:22 UTC",
-  "fingerprint": "28a713fc033c4155ba3c04f7c77fc74f",
-  "total": 1904,
-  "working": 1726,
-  "in_grace_period": 20,
-  "dead": 178,
-  "hd_channels": 686,
+  "updated_at": "2026-11-29 02:22 UTC",
+  "fingerprint": "c10b0f78119f6002470879e293f74049",
+  "total": 1906,
+  "working": 1722,
+  "in_grace_period": 17,
+  "dead": 184,
+  "hd_channels": 684,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 106,
-      "working": 91,
-      "hd": 46
+      "working": 90,
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 33,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 745,
-      "working": 676,
+      "working": 674,
       "hd": 245
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 149,
-      "working": 134,
-      "hd": 57
+      "working": 131,
+      "hd": 55
     },
     "Marathi": {
       "total": 46,
@@ -73,9 +73,9 @@
       "hd": 13
     },
     "Other": {
-      "total": 30,
-      "working": 22,
-      "hd": 14
+      "total": 32,
+      "working": 24,
+      "hd": 15
     },
     "Punjabi": {
       "total": 168,
@@ -128,6 +128,11 @@
       "name": "Aakaash Aath (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "AJ Net News (576p)",
+      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "AKD Calcutta News (576p)",
@@ -225,8 +230,18 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "CCTV Kunnamkulam (720p)",
+      "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/playlist.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "Chintpurni Live (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCHINTPURNILIVE/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "City Channel HD (1080p)",
+      "url": "https://live.skystream.in/live/citytv2924/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -770,6 +785,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Shiksha TV (720p)",
       "url": "http://103.89.46.106:8080/hls/shikshatvhd/index.m3u8",
       "reason": "URLError"
@@ -803,6 +828,11 @@
       "name": "Soham TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSOHAMTV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Sony Aath (1080p)",
+      "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Sony Aath (576p)",
