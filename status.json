@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29 10:42 UTC",
-  "fingerprint": "1f51d1e59a542f1a4588e236868eecac",
+  "updated_at": "2026-11-29 18:53 UTC",
+  "fingerprint": "40ec9f269036dc252c480cb9ffe0b6aa",
   "total": 1906,
   "working": 1721,
-  "in_grace_period": 43,
+  "in_grace_period": 48,
   "dead": 185,
   "hd_channels": 684,
   "languages": {
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 106,
-      "working": 89,
+      "working": 90,
       "hd": 46
     },
     "Bhojpuri": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 745,
-      "working": 675,
+      "working": 674,
       "hd": 243
     },
     "Kannada": {
@@ -263,6 +263,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Dangal 2 (576p)",
+      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Manipur (576p)",
@@ -548,11 +553,6 @@
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Khushboo Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Kolkata TV (576p)",
