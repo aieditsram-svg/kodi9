@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-30 09:29 UTC",
-  "fingerprint": "7f1c157172eb5ce51fa0a3cd3b17c8ee",
+  "updated_at": "2026-11-30 22:51 UTC",
+  "fingerprint": "6cf930314de2578363879f8daf1e541f",
   "total": 1908,
-  "working": 1692,
-  "in_grace_period": 24,
-  "dead": 216,
+  "working": 1694,
+  "in_grace_period": 13,
+  "dead": 214,
   "hd_channels": 684,
   "languages": {
     "Assamese": {
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 106,
-      "working": 90,
-      "hd": 46
+      "working": 91,
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 33,
@@ -30,7 +30,7 @@
     "English": {
       "total": 143,
       "working": 129,
-      "hd": 54
+      "hd": 55
     },
     "Gujarati": {
       "total": 48,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 745,
-      "working": 646,
-      "hd": 243
+      "working": 647,
+      "hd": 244
     },
     "Kannada": {
       "total": 72,
@@ -75,12 +75,12 @@
     "Other": {
       "total": 32,
       "working": 24,
-      "hd": 14
+      "hd": 15
     },
     "Punjabi": {
       "total": 168,
       "working": 152,
-      "hd": 56
+      "hd": 55
     },
     "Santali": {
       "total": 2,
@@ -95,7 +95,7 @@
     "Telugu": {
       "total": 191,
       "working": 173,
-      "hd": 66
+      "hd": 65
     },
     "Urdu": {
       "total": 22,
@@ -163,11 +163,6 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Apna Punjab TV (720p)",
-      "url": "https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Aradana TV (576p)",
@@ -963,11 +958,6 @@
       "name": "Soham TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSOHAMTV/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Sony Aath (1080p)",
-      "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Sony Aath (576p)",
