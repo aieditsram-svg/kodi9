@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30 00:57 UTC",
-  "fingerprint": "11dc162f485995b61157a6c33b54ec11",
-  "total": 1906,
-  "working": 1688,
-  "in_grace_period": 8,
-  "dead": 218,
-  "hd_channels": 680,
+  "updated_at": "2026-11-30 09:29 UTC",
+  "fingerprint": "7f1c157172eb5ce51fa0a3cd3b17c8ee",
+  "total": 1908,
+  "working": 1692,
+  "in_grace_period": 24,
+  "dead": 216,
+  "hd_channels": 684,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 106,
       "working": 90,
-      "hd": 45
+      "hd": 46
     },
     "Bhojpuri": {
       "total": 33,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 745,
-      "working": 648,
+      "working": 646,
       "hd": 243
     },
     "Kannada": {
@@ -53,9 +53,9 @@
       "hd": 1
     },
     "Malayalam": {
-      "total": 149,
-      "working": 131,
-      "hd": 54
+      "total": 151,
+      "working": 135,
+      "hd": 58
     },
     "Marathi": {
       "total": 46,
@@ -75,7 +75,7 @@
     "Other": {
       "total": 32,
       "working": 24,
-      "hd": 15
+      "hd": 14
     },
     "Punjabi": {
       "total": 168,
@@ -94,7 +94,7 @@
     },
     "Telugu": {
       "total": 191,
-      "working": 171,
+      "working": 173,
       "hd": 66
     },
     "Urdu": {
@@ -272,11 +272,6 @@
     {
       "name": "Chintpurni Live (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCHINTPURNILIVE/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "City Channel HD (1080p)",
-      "url": "https://live.skystream.in/live/citytv2924/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -605,6 +600,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Ishwar Bhakti TV (720p)",
+      "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/ishwartvlive/tv.stream/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Jaihind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HJAIHIND/index.m3u8",
       "reason": "HTTP 403"
@@ -815,16 +815,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Prime9 News (1080p)",
-      "url": "https://stream.ottlive.co.in/prime9news/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Prime9 News (1080p)",
-      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/25259c4f-6592-4611-b1cd-8955943617c6/index.m3u8",
-      "reason": "HTTP 504"
-    },
-    {
       "name": "PTC News (576p) [Geo-blocked]",
       "url": "https://ptc.cdn.runn.tv/ptc_newsCDN/master/playlist.m3u8",
       "reason": "HTTP 403"
@@ -873,6 +863,11 @@
       "name": "Rupasi Bangla (576p)",
       "url": "https://tvsen6.aynaott.com/a4L7Tcqv/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Sadhna Plus News (720p)",
+      "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhananewstv/live.stream/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sadhna Plus News (576p)",
@@ -1013,11 +1008,6 @@
       "name": "Starnet (480p)",
       "url": "https://5a1178b42cc03.streamlock.net/8220/8220/playlist.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
