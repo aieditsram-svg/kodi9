@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-02 09:07 UTC",
-  "fingerprint": "22723da07eb94f92fac2c070a98d0406",
+  "updated_at": "2026-12-03 11:26 UTC",
+  "fingerprint": "157fede97e510cd0747acc460395b4d2",
   "total": 1840,
-  "working": 1683,
-  "in_grace_period": 30,
-  "dead": 157,
+  "working": 1677,
+  "in_grace_period": 136,
+  "dead": 163,
   "hd_channels": 674,
   "languages": {
     "Assamese": {
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 90,
+      "working": 89,
       "hd": 45
     },
     "Bhojpuri": {
@@ -29,7 +29,7 @@
     },
     "English": {
       "total": 140,
-      "working": 128,
+      "working": 127,
       "hd": 54
     },
     "Gujarati": {
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 640,
-      "hd": 237
+      "working": 636,
+      "hd": 238
     },
     "Kannada": {
       "total": 69,
@@ -80,7 +80,7 @@
     "Punjabi": {
       "total": 161,
       "working": 153,
-      "hd": 56
+      "hd": 55
     },
     "Santali": {
       "total": 2,
@@ -135,6 +135,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "All Time Movies (576p)",
+      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Anand Wari TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8",
       "reason": "HTTP 403"
@@ -165,9 +170,19 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "B4U Kadak (1080p)",
+      "url": "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "B4U Kadak (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "B4U Movies (1080p)",
+      "url": "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "B4U Movies (576p)",
@@ -178,6 +193,11 @@
       "name": "B4U Movies (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "B4U Music (1080p)",
+      "url": "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "B4U Music (576p)",
@@ -418,6 +438,11 @@
       "name": "Gujarat First (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGUJARATFIRST/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Harvest USA (576p)",
+      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Hi Dost! (576p)",
@@ -688,6 +713,11 @@
       "name": "Sangeet Bangla (576p)",
       "url": "http://103.165.93.31:8095/sangeetBangla/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sansad TV 1 HD (1080p)",
