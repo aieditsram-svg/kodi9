@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05 13:32 UTC",
-  "fingerprint": "3dcc39748fe0777366a25d192da586af",
+  "updated_at": "2026-12-05 21:27 UTC",
+  "fingerprint": "cee57426b74feb96532691d660b6224f",
   "total": 1840,
-  "working": 1664,
-  "in_grace_period": 18,
-  "dead": 176,
-  "hd_channels": 663,
+  "working": 1665,
+  "in_grace_period": 24,
+  "dead": 175,
+  "hd_channels": 659,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 89,
-      "hd": 45
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
@@ -30,7 +30,7 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 55
+      "hd": 54
     },
     "Gujarati": {
       "total": 48,
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 129,
-      "hd": 54
+      "working": 130,
+      "hd": 55
     },
     "Marathi": {
       "total": 45,
       "working": 43,
-      "hd": 19
+      "hd": 18
     },
     "Nepali": {
       "total": 6,
@@ -95,7 +95,7 @@
     "Telugu": {
       "total": 181,
       "working": 167,
-      "hd": 63
+      "hd": 62
     },
     "Urdu": {
       "total": 21,
@@ -673,11 +673,6 @@
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Powran Media (720p) [Not 24/7]",
-      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
