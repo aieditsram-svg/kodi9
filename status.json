@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04 23:12 UTC",
-  "fingerprint": "fbfe84906784d680954beddc58a2ca3c",
+  "updated_at": "2026-12-05 04:22 UTC",
+  "fingerprint": "10c53ea2e75a7fb738b89401155d273d",
   "total": 1840,
-  "working": 1667,
-  "in_grace_period": 16,
-  "dead": 173,
-  "hd_channels": 664,
+  "working": 1663,
+  "in_grace_period": 19,
+  "dead": 177,
+  "hd_channels": 663,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 89,
+      "working": 88,
       "hd": 44
     },
     "Bhojpuri": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 712,
-      "working": 634,
+      "working": 632,
       "hd": 234
     },
     "Kannada": {
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 146,
-      "hd": 70
+      "working": 145,
+      "hd": 69
     },
     "Telugu": {
       "total": 181,
@@ -640,6 +640,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "News Hour (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlNEWSHOUR/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
@@ -653,6 +658,11 @@
       "name": "Nickelodeon",
       "url": "http://103.148.210.190:8000/play/a0zu",
       "reason": "URLError"
+    },
+    {
+      "name": "Only Bharat (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Peace of Mind TV (576p)",
@@ -715,6 +725,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Raj TV (1080p)",
+      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "RDX Goa (720p) [Geo-blocked]",
       "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
       "reason": "HTTP 401"
@@ -753,6 +768,11 @@
       "name": "Sangeet Bangla (576p)",
       "url": "http://103.165.93.31:8095/sangeetBangla/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sansad TV 1 HD (1080p)",
@@ -820,11 +840,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
@@ -858,6 +873,11 @@
       "name": "Tarang TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/tarang/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Thanima (1080p)",
+      "url": "https://live.skystream.in/live/thanimatvtvm/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Thanthi TV (576p)",
