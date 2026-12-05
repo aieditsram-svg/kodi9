@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-05 04:22 UTC",
-  "fingerprint": "10c53ea2e75a7fb738b89401155d273d",
+  "updated_at": "2026-12-05 13:32 UTC",
+  "fingerprint": "3dcc39748fe0777366a25d192da586af",
   "total": 1840,
-  "working": 1663,
-  "in_grace_period": 19,
-  "dead": 177,
+  "working": 1664,
+  "in_grace_period": 18,
+  "dead": 176,
   "hd_channels": 663,
   "languages": {
     "Assamese": {
@@ -14,13 +14,13 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 88,
-      "hd": 44
+      "working": 89,
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 33,
       "working": 31,
-      "hd": 13
+      "hd": 12
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 712,
       "working": 632,
-      "hd": 234
+      "hd": 233
     },
     "Kannada": {
       "total": 69,
@@ -55,7 +55,7 @@
     "Malayalam": {
       "total": 146,
       "working": 129,
-      "hd": 53
+      "hd": 54
     },
     "Marathi": {
       "total": 45,
@@ -367,7 +367,7 @@
     {
       "name": "FashionTV (576p)",
       "url": "https://mumt01.tangotv.in/O5aw8Zn3FASHIONTV/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "FashionTV (576p)",
@@ -595,6 +595,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "MNTV (1080p)",
+      "url": "https://mntv.livebox.co.in/mntvhls/live.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "MTV International (576p)",
       "url": "https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8",
       "reason": "HTTP 403"
@@ -725,14 +730,14 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Raj TV (1080p)",
-      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "RDX Goa (720p) [Geo-blocked]",
       "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
       "reason": "HTTP 401"
+    },
+    {
+      "name": "Real News Kerala (1080p) [Not 24/7]",
+      "url": "https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Republic Business (576p) [Geo-blocked]",
@@ -768,11 +773,6 @@
       "name": "Sangeet Bangla (576p)",
       "url": "http://103.165.93.31:8095/sangeetBangla/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sangeet Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Sansad TV 1 HD (1080p)",
@@ -922,11 +922,6 @@
     {
       "name": "Vasanth TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/VasanthTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "VCV (720p) [Not 24/7]",
-      "url": "https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
