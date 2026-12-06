@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-05 21:27 UTC",
-  "fingerprint": "cee57426b74feb96532691d660b6224f",
-  "total": 1840,
-  "working": 1665,
-  "in_grace_period": 24,
-  "dead": 175,
+  "updated_at": "2026-12-06 02:34 UTC",
+  "fingerprint": "c041e20d3584d5bfee050b905bc1f2e0",
+  "total": 1851,
+  "working": 1671,
+  "in_grace_period": 31,
+  "dead": 180,
   "hd_channels": 659,
   "languages": {
     "Assamese": {
@@ -18,7 +18,7 @@
       "hd": 43
     },
     "Bhojpuri": {
-      "total": 33,
+      "total": 34,
       "working": 31,
       "hd": 12
     },
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 140,
-      "working": 128,
-      "hd": 54
+      "working": 126,
+      "hd": 52
     },
     "Gujarati": {
       "total": 48,
@@ -38,9 +38,9 @@
       "hd": 19
     },
     "Hindi": {
-      "total": 712,
-      "working": 632,
-      "hd": 233
+      "total": 720,
+      "working": 639,
+      "hd": 235
     },
     "Kannada": {
       "total": 69,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 130,
-      "hd": 55
+      "working": 129,
+      "hd": 54
     },
     "Marathi": {
       "total": 45,
@@ -75,7 +75,7 @@
     "Other": {
       "total": 31,
       "working": 24,
-      "hd": 15
+      "hd": 14
     },
     "Punjabi": {
       "total": 161,
@@ -88,14 +88,14 @@
       "hd": 1
     },
     "Tamil": {
-      "total": 162,
-      "working": 145,
-      "hd": 69
+      "total": 163,
+      "working": 146,
+      "hd": 70
     },
     "Telugu": {
-      "total": 181,
-      "working": 167,
-      "hd": 62
+      "total": 182,
+      "working": 168,
+      "hd": 63
     },
     "Urdu": {
       "total": 21,
@@ -198,11 +198,6 @@
       "name": "B4U Movies (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "B4U Music (1080p)",
-      "url": "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "B4U Music (576p)",
@@ -480,6 +475,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Indywood TV (720p)",
+      "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8",
+      "reason": "URLError"
+    },
+    {
       "name": "INews (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -555,6 +555,11 @@
       "reason": "RemoteDisconnected"
     },
     {
+      "name": "Manoranjan Prime (576p)",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVMANORANJANPRIME/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Manoranjan TV (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/889274687?profile=pass",
       "reason": "RemoteDisconnected"
@@ -583,6 +588,11 @@
       "name": "MBC TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/MBCTV/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "MediBizTV (720p)",
+      "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Mercy TV (576p)",
@@ -618,6 +628,11 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "News 1st (576p)",
@@ -835,6 +850,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
@@ -968,6 +988,11 @@
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "NDTV India (576p)",
+      "url": "http://58.147.140.106:8000/play/a0fn/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
