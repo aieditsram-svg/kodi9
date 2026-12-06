@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06 10:49 UTC",
-  "fingerprint": "6eb3cfa9cee7b3524aa5b95b35c1261a",
+  "updated_at": "2026-12-06 18:56 UTC",
+  "fingerprint": "b807545a8a0cedfd5cd675586ac8aa6a",
   "total": 1851,
-  "working": 1670,
-  "in_grace_period": 18,
-  "dead": 181,
-  "hd_channels": 664,
+  "working": 1667,
+  "in_grace_period": 12,
+  "dead": 184,
+  "hd_channels": 663,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 720,
-      "working": 639,
-      "hd": 236
+      "working": 638,
+      "hd": 235
     },
     "Kannada": {
       "total": 69,
@@ -54,7 +54,7 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 129,
+      "working": 128,
       "hd": 53
     },
     "Marathi": {
@@ -74,7 +74,7 @@
     },
     "Other": {
       "total": 31,
-      "working": 24,
+      "working": 23,
       "hd": 14
     },
     "Punjabi": {
@@ -635,6 +635,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Network 10 (720p)",
+      "url": "https://network10.livebox.co.in/network10outhls/live.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1 India (576p)",
       "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
       "reason": "HTTP 404"
@@ -675,6 +680,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "NewStar (576p)",
+      "url": "https://live.skystream.in/live/newsstar2924/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "NewsX World (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSXWORLD/index.m3u8",
       "reason": "HTTP 403"
@@ -693,6 +703,11 @@
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Powran Media (720p) [Not 24/7]",
+      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
