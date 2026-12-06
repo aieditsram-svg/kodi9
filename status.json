@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06 02:34 UTC",
-  "fingerprint": "c041e20d3584d5bfee050b905bc1f2e0",
+  "updated_at": "2026-12-06 10:49 UTC",
+  "fingerprint": "6eb3cfa9cee7b3524aa5b95b35c1261a",
   "total": 1851,
-  "working": 1671,
-  "in_grace_period": 31,
-  "dead": 180,
-  "hd_channels": 659,
+  "working": 1670,
+  "in_grace_period": 18,
+  "dead": 181,
+  "hd_channels": 664,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,12 +15,12 @@
     "Bengali": {
       "total": 100,
       "working": 89,
-      "hd": 43
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 34,
-      "working": 31,
-      "hd": 12
+      "working": 32,
+      "hd": 13
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 720,
       "working": 639,
-      "hd": 235
+      "hd": 236
     },
     "Kannada": {
       "total": 69,
@@ -55,12 +55,12 @@
     "Malayalam": {
       "total": 146,
       "working": 129,
-      "hd": 54
+      "hd": 53
     },
     "Marathi": {
       "total": 45,
       "working": 43,
-      "hd": 18
+      "hd": 19
     },
     "Nepali": {
       "total": 6,
@@ -94,12 +94,12 @@
     },
     "Telugu": {
       "total": 182,
-      "working": 168,
-      "hd": 63
+      "working": 167,
+      "hd": 64
     },
     "Urdu": {
       "total": 21,
-      "working": 20,
+      "working": 21,
       "hd": 6
     }
   },
@@ -143,6 +143,11 @@
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "All Time Movies (576p)",
+      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Anand Wari TV (576p)",
@@ -240,6 +245,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "BVG (576p)",
+      "url": "https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
       "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
       "reason": "HTTP 404"
@@ -283,11 +293,6 @@
       "name": "DD Punjabi (576p)",
       "url": "https://fta.ektv.in/live/177/master.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "DD Urdu (576p)",
-      "url": "https://mumbai-edge.smartplaytv.in/DDUrdu/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Dharsan TV (720p)",
@@ -440,6 +445,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Harvest USA (576p)",
+      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Hebron TV (1080p)",
       "url": "https://account20.livebox.co.in/charleshls/live.m3u8",
       "reason": "HTTP 404"
@@ -553,11 +563,6 @@
       "name": "Manoranjan Grand (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/1752367052?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "Manoranjan Prime (576p)",
-      "url": "https://mumt06.tangotv.in/qYyB8fXVMANORANJANPRIME/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -930,6 +935,11 @@
       "reason": "RemoteDisconnected"
     },
     {
+      "name": "TV9 Telugu (576p)",
+      "url": "https://streams.tangotv.in/TV9TELUGU/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Valam TV Dayro (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HVALAMDAIRO/index.m3u8",
       "reason": "HTTP 403"
@@ -988,11 +998,6 @@
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "NDTV India (576p)",
-      "url": "http://58.147.140.106:8000/play/a0fn/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
