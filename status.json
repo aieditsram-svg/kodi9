@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-07 09:12 UTC",
-  "fingerprint": "50ed4df76f65faa90948eda43235c9a9",
+  "updated_at": "2026-12-07 22:51 UTC",
+  "fingerprint": "f915bb68780377bdd431bcf6794ec14f",
   "total": 1850,
-  "working": 1676,
-  "in_grace_period": 74,
-  "dead": 174,
-  "hd_channels": 648,
+  "working": 1682,
+  "in_grace_period": 26,
+  "dead": 168,
+  "hd_channels": 671,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 89,
-      "hd": 45
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 34,
@@ -35,17 +35,17 @@
     "Gujarati": {
       "total": 48,
       "working": 45,
-      "hd": 18
+      "hd": 19
     },
     "Hindi": {
       "total": 719,
-      "working": 642,
-      "hd": 234
+      "working": 644,
+      "hd": 239
     },
     "Kannada": {
       "total": 69,
       "working": 63,
-      "hd": 25
+      "hd": 27
     },
     "Konkani": {
       "total": 3,
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 130,
-      "hd": 50
+      "working": 131,
+      "hd": 54
     },
     "Marathi": {
       "total": 45,
       "working": 43,
-      "hd": 16
+      "hd": 19
     },
     "Nepali": {
       "total": 6,
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 161,
-      "working": 149,
-      "hd": 53
+      "working": 153,
+      "hd": 56
     },
     "Santali": {
       "total": 2,
@@ -89,13 +89,13 @@
     },
     "Tamil": {
       "total": 163,
-      "working": 146,
-      "hd": 64
+      "working": 145,
+      "hd": 69
     },
     "Telugu": {
       "total": 182,
       "working": 167,
-      "hd": 62
+      "hd": 64
     },
     "Urdu": {
       "total": 21,
@@ -635,11 +635,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "News Hour (576p)",
-      "url": "https://mumt07.tangotv.in/zHjX9OFlNEWSHOUR/index.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
@@ -652,11 +647,6 @@
     {
       "name": "Nickelodeon",
       "url": "http://103.148.210.190:8000/play/a0zu",
-      "reason": "URLError"
-    },
-    {
-      "name": "Only Bharat (576p)",
-      "url": "https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8",
       "reason": "URLError"
     },
     {
@@ -690,21 +680,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Punjabi Music HD (720p)",
-      "url": "https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Punjabi TV (720p)",
-      "url": "https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Punjabi TV (576p)",
-      "url": "https://mumt07.tangotv.in/zHjX9OFlPUNJABITV/index.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "R Plus Gold (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRPLUSGOLD/index.m3u8",
       "reason": "HTTP 403"
@@ -718,11 +693,6 @@
       "name": "RDX Goa (720p) [Geo-blocked]",
       "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
       "reason": "HTTP 401"
-    },
-    {
-      "name": "Real News Kerala (1080p) [Not 24/7]",
-      "url": "https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "Republic Business (576p) [Geo-blocked]",
@@ -778,11 +748,6 @@
       "name": "Shemaroo Filmi Gaane (1080p)",
       "url": "https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Shree Hazur Sahibji (720p)",
-      "url": "https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Shubh Cinema TV (576p)",
@@ -957,12 +922,17 @@
     {
       "name": "Zee News (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlZEENEWS/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "ME24 Tamil (720p)",
+      "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
