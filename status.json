@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06 18:56 UTC",
-  "fingerprint": "b807545a8a0cedfd5cd675586ac8aa6a",
-  "total": 1851,
-  "working": 1667,
-  "in_grace_period": 12,
-  "dead": 184,
-  "hd_channels": 663,
+  "updated_at": "2026-12-07 00:53 UTC",
+  "fingerprint": "2368e88d779d4d3242c4b522d5520e1c",
+  "total": 1850,
+  "working": 1670,
+  "in_grace_period": 11,
+  "dead": 180,
+  "hd_channels": 662,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 89,
-      "hd": 45
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 34,
@@ -38,8 +38,8 @@
       "hd": 19
     },
     "Hindi": {
-      "total": 720,
-      "working": 638,
+      "total": 719,
+      "working": 640,
       "hd": 235
     },
     "Kannada": {
@@ -54,7 +54,7 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 128,
+      "working": 129,
       "hd": 53
     },
     "Marathi": {
@@ -135,19 +135,9 @@
       "reason": "RemoteDisconnected"
     },
     {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "All Time Movies (576p)",
-      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Anand Wari TV (576p)",
@@ -640,11 +630,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "News 1 India (576p)",
-      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -705,8 +690,8 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Powran Media (720p) [Not 24/7]",
-      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
+      "name": "Periyar Vision (1080p)",
+      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
       "reason": "HTTP 503"
     },
     {
@@ -858,11 +843,6 @@
       "name": "Sony Aath (576p)",
       "url": "http://103.165.93.31:8095/sonyAath/index.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sony Sports Ten 3 Hindi (1080p)",
-      "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Spondon (1080p)",
