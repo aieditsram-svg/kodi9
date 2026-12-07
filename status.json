@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-07 00:53 UTC",
-  "fingerprint": "2368e88d779d4d3242c4b522d5520e1c",
+  "updated_at": "2026-12-07 09:12 UTC",
+  "fingerprint": "50ed4df76f65faa90948eda43235c9a9",
   "total": 1850,
-  "working": 1670,
-  "in_grace_period": 11,
-  "dead": 180,
-  "hd_channels": 662,
+  "working": 1676,
+  "in_grace_period": 74,
+  "dead": 174,
+  "hd_channels": 648,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 89,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 34,
@@ -29,23 +29,23 @@
     },
     "English": {
       "total": 140,
-      "working": 126,
-      "hd": 52
+      "working": 128,
+      "hd": 53
     },
     "Gujarati": {
       "total": 48,
       "working": 45,
-      "hd": 19
+      "hd": 18
     },
     "Hindi": {
       "total": 719,
-      "working": 640,
-      "hd": 235
+      "working": 642,
+      "hd": 234
     },
     "Kannada": {
       "total": 69,
       "working": 63,
-      "hd": 27
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 129,
-      "hd": 53
+      "working": 130,
+      "hd": 50
     },
     "Marathi": {
       "total": 45,
       "working": 43,
-      "hd": 19
+      "hd": 16
     },
     "Nepali": {
       "total": 6,
@@ -74,8 +74,8 @@
     },
     "Other": {
       "total": 31,
-      "working": 23,
-      "hd": 14
+      "working": 24,
+      "hd": 15
     },
     "Punjabi": {
       "total": 161,
@@ -90,12 +90,12 @@
     "Tamil": {
       "total": 163,
       "working": 146,
-      "hd": 70
+      "hd": 64
     },
     "Telugu": {
       "total": 182,
       "working": 167,
-      "hd": 64
+      "hd": 62
     },
     "Urdu": {
       "total": 21,
@@ -233,11 +233,6 @@
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "BVG (576p)",
-      "url": "https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
@@ -475,11 +470,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Indywood TV (720p)",
-      "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "INews (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -585,11 +575,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "MediBizTV (720p)",
-      "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "Mercy TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMERCYTV/index.m3u8",
       "reason": "HTTP 403"
@@ -625,11 +610,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Network 10 (720p)",
-      "url": "https://network10.livebox.co.in/network10outhls/live.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -657,17 +637,12 @@
     {
       "name": "News Hour (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWSHOUR/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "NewStar (576p)",
-      "url": "https://live.skystream.in/live/newsstar2924/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "NewsX World (576p)",
@@ -682,17 +657,12 @@
     {
       "name": "Only Bharat (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Peace of Mind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPEACEOFMIND/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -732,7 +702,7 @@
     {
       "name": "Punjabi TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPUNJABITV/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "R Plus Gold (576p)",
@@ -987,7 +957,7 @@
     {
       "name": "Zee News (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlZEENEWS/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "Zee South Flix (1080p)",
