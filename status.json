@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-07 22:51 UTC",
-  "fingerprint": "f915bb68780377bdd431bcf6794ec14f",
-  "total": 1850,
-  "working": 1682,
-  "in_grace_period": 26,
-  "dead": 168,
-  "hd_channels": 671,
+  "updated_at": "2026-12-08 07:55 UTC",
+  "fingerprint": "57525efe9849232f9778f2050c5a58b6",
+  "total": 1849,
+  "working": 1678,
+  "in_grace_period": 21,
+  "dead": 171,
+  "hd_channels": 672,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 89,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 34,
@@ -29,18 +29,18 @@
     },
     "English": {
       "total": 140,
-      "working": 128,
+      "working": 127,
       "hd": 53
     },
     "Gujarati": {
       "total": 48,
-      "working": 45,
+      "working": 44,
       "hd": 19
     },
     "Hindi": {
       "total": 719,
-      "working": 644,
-      "hd": 239
+      "working": 642,
+      "hd": 238
     },
     "Kannada": {
       "total": 69,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 131,
-      "hd": 54
+      "working": 129,
+      "hd": 53
     },
     "Marathi": {
       "total": 45,
@@ -73,14 +73,14 @@
       "hd": 12
     },
     "Other": {
-      "total": 31,
+      "total": 30,
       "working": 24,
       "hd": 15
     },
     "Punjabi": {
       "total": 161,
       "working": 153,
-      "hd": 56
+      "hd": 57
     },
     "Santali": {
       "total": 2,
@@ -89,12 +89,12 @@
     },
     "Tamil": {
       "total": 163,
-      "working": 145,
-      "hd": 69
+      "working": 146,
+      "hd": 70
     },
     "Telugu": {
       "total": 182,
-      "working": 167,
+      "working": 168,
       "hd": 64
     },
     "Urdu": {
@@ -140,6 +140,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "All Time Movies (576p)",
+      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Anand Wari TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8",
       "reason": "HTTP 403"
@@ -178,6 +183,11 @@
       "name": "B4U Kadak (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "B4U Kadak (576p)",
+      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "B4U Movies (1080p)",
@@ -240,6 +250,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "CCV (480p)",
+      "url": "https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Chintpurni Live (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCHINTPURNILIVE/index.m3u8",
       "reason": "HTTP 404"
@@ -268,6 +283,11 @@
       "name": "Dangal TV (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/359795895?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "DD Girnar (576p)",
+      "url": "https://fta.ektv.in/live/368/master.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD News (576p)",
@@ -435,11 +455,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Hebron TV (1080p)",
-      "url": "https://account20.livebox.co.in/charleshls/live.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Hi Dost! (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HHIDOST/index.m3u8",
       "reason": "HTTP 403"
@@ -458,6 +473,11 @@
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "India Ahead (576p)",
+      "url": "https://mumt05.tangotv.in/87NeALx2INDIAAHEAD/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "India News (576p)",
@@ -855,19 +875,9 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Travelxp Russia (1080p)",
-      "url": "http://stream.mcquack.net/451/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "TV9 Bharatvarsh (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/581061846?profile=pass",
       "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "TV9 Telugu (576p)",
-      "url": "https://streams.tangotv.in/TV9TELUGU/ORIGIN/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Valam TV Dayro (576p)",
@@ -877,6 +887,11 @@
     {
       "name": "Vasanth TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/VasanthTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "VCV (720p) [Not 24/7]",
+      "url": "https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
