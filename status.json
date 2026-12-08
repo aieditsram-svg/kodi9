@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08 07:55 UTC",
-  "fingerprint": "57525efe9849232f9778f2050c5a58b6",
+  "updated_at": "2026-12-08 19:58 UTC",
+  "fingerprint": "f1ed8fd8f7a310ffb634a49064434a01",
   "total": 1849,
-  "working": 1678,
-  "in_grace_period": 21,
-  "dead": 171,
+  "working": 1674,
+  "in_grace_period": 40,
+  "dead": 175,
   "hd_channels": 672,
   "languages": {
     "Assamese": {
@@ -15,12 +15,12 @@
     "Bengali": {
       "total": 100,
       "working": 89,
-      "hd": 45
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 34,
-      "working": 32,
-      "hd": 13
+      "working": 31,
+      "hd": 12
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 140,
-      "working": 127,
-      "hd": 53
+      "working": 128,
+      "hd": 54
     },
     "Gujarati": {
       "total": 48,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 719,
-      "working": 642,
-      "hd": 238
+      "working": 641,
+      "hd": 239
     },
     "Kannada": {
       "total": 69,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 146,
-      "working": 129,
-      "hd": 53
+      "working": 130,
+      "hd": 54
     },
     "Marathi": {
       "total": 45,
@@ -75,11 +75,11 @@
     "Other": {
       "total": 30,
       "working": 24,
-      "hd": 15
+      "hd": 14
     },
     "Punjabi": {
       "total": 161,
-      "working": 153,
+      "working": 149,
       "hd": 57
     },
     "Santali": {
@@ -140,11 +140,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "All Time Movies (576p)",
-      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Anand Wari TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8",
       "reason": "HTTP 403"
@@ -168,6 +163,11 @@
       "name": "B4U Bhojpuri (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/1866402338?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "B4U Bhojpuri Plus (1080p)",
+      "url": "https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8",
+      "reason": "HTTP 504"
     },
     {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
@@ -243,11 +243,6 @@
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
-      "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "CCV (480p)",
@@ -475,11 +470,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "India Ahead (576p)",
-      "url": "https://mumt05.tangotv.in/87NeALx2INDIAAHEAD/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "India News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINDIANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -548,6 +538,16 @@
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Living India News (576p)",
+      "url": "https://streams.tangotv.in/LIVINGINDIANEWS/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Maha Punjabi (576p)",
+      "url": "https://fta.ektv.in/live/640/master.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Mahaa Max (576p)",
@@ -770,6 +770,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -838,6 +848,16 @@
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://mumt04.tangotv.in/m18aqlK4TABBARHITS/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Tarang TV (576p)",
