@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08 19:58 UTC",
-  "fingerprint": "f1ed8fd8f7a310ffb634a49064434a01",
-  "total": 1849,
-  "working": 1674,
-  "in_grace_period": 40,
-  "dead": 175,
+  "updated_at": "2026-12-09 04:37 UTC",
+  "fingerprint": "d89bbb4cba5544c5c0c28edf9c5afb95",
+  "total": 1850,
+  "working": 1673,
+  "in_grace_period": 24,
+  "dead": 177,
   "hd_channels": 672,
   "languages": {
     "Assamese": {
@@ -30,7 +30,7 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 54
+      "hd": 53
     },
     "Gujarati": {
       "total": 48,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 719,
-      "working": 641,
+      "working": 640,
       "hd": 239
     },
     "Kannada": {
@@ -53,8 +53,8 @@
       "hd": 1
     },
     "Malayalam": {
-      "total": 146,
-      "working": 130,
+      "total": 147,
+      "working": 131,
       "hd": 54
     },
     "Marathi": {
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 161,
-      "working": 149,
+      "working": 148,
       "hd": 57
     },
     "Santali": {
@@ -148,6 +148,11 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Anjan TV (720p)",
+      "url": "https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "Asianet Middle East (576p)",
@@ -278,6 +283,11 @@
       "name": "Dangal TV (576p)",
       "url": "http://163.61.226.31:9981/stream/channelid/359795895?profile=pass",
       "reason": "RemoteDisconnected"
+    },
+    {
+      "name": "Dangal TV (576p)",
+      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Girnar (576p)",
@@ -620,6 +630,11 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "Namdhari (404p) [Not 24/7]",
+      "url": "https://namdhari.tv/live/sbs1.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "NDTV India (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -770,16 +785,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -813,6 +818,11 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "STV Haryana News (576p)",
+      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sun Surya HD (1080p)",
