@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09 04:37 UTC",
-  "fingerprint": "d89bbb4cba5544c5c0c28edf9c5afb95",
+  "updated_at": "2026-12-09 18:23 UTC",
+  "fingerprint": "677a5f20832214e3daf80f6a25e225f3",
   "total": 1850,
-  "working": 1673,
-  "in_grace_period": 24,
-  "dead": 177,
-  "hd_channels": 672,
+  "working": 1670,
+  "in_grace_period": 18,
+  "dead": 180,
+  "hd_channels": 670,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 89,
+      "working": 88,
       "hd": 44
     },
     "Bhojpuri": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 719,
-      "working": 640,
+      "working": 641,
       "hd": 239
     },
     "Kannada": {
@@ -54,7 +54,7 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 131,
+      "working": 130,
       "hd": 54
     },
     "Marathi": {
@@ -74,13 +74,13 @@
     },
     "Other": {
       "total": 30,
-      "working": 24,
-      "hd": 14
+      "working": 22,
+      "hd": 13
     },
     "Punjabi": {
       "total": 161,
       "working": 148,
-      "hd": 57
+      "hd": 56
     },
     "Santali": {
       "total": 2,
@@ -135,6 +135,11 @@
       "reason": "RemoteDisconnected"
     },
     {
+      "name": "AJ Net News (576p)",
+      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -148,11 +153,6 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Anjan TV (720p)",
-      "url": "https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "Asianet Middle East (576p)",
@@ -248,6 +248,11 @@
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "CC NET (1080p)",
+      "url": "https://live.skystream.in/live/ccnet7082/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "CCV (480p)",
@@ -675,6 +680,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "NewStar (576p)",
+      "url": "https://live.skystream.in/live/newsstar2924/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "NewsX World (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSXWORLD/index.m3u8",
       "reason": "HTTP 403"
@@ -877,7 +887,7 @@
     {
       "name": "Thanima (1080p)",
       "url": "https://live.skystream.in/live/thanimatvtvm/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "TimeoutError"
     },
     {
       "name": "Thanthi TV (576p)",
@@ -932,6 +942,11 @@
     {
       "name": "Win TV (576p)",
       "url": "https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Zee Bangla HD (720p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/ZeeBangla/index.m3u8",
       "reason": "HTTP 404"
     },
     {
