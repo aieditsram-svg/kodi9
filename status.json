@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11 00:44 UTC",
-  "fingerprint": "6ddb417ed8a2e630f87bfd9d80acf701",
+  "updated_at": "2026-12-11 15:52 UTC",
+  "fingerprint": "05b13c5fc61a70cae4449f36666ea3c0",
   "total": 1846,
   "working": 1674,
-  "in_grace_period": 19,
+  "in_grace_period": 46,
   "dead": 172,
   "hd_channels": 666,
   "languages": {
@@ -20,7 +20,7 @@
     "Bhojpuri": {
       "total": 34,
       "working": 31,
-      "hd": 10
+      "hd": 12
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -30,7 +30,7 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 54
+      "hd": 53
     },
     "Gujarati": {
       "total": 48,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 715,
-      "working": 643,
-      "hd": 237
+      "working": 644,
+      "hd": 235
     },
     "Kannada": {
       "total": 69,
@@ -70,12 +70,12 @@
     "Odia": {
       "total": 33,
       "working": 29,
-      "hd": 11
+      "hd": 12
     },
     "Other": {
       "total": 30,
-      "working": 22,
-      "hd": 13
+      "working": 21,
+      "hd": 12
     },
     "Punjabi": {
       "total": 161,
@@ -213,11 +213,6 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -948,6 +943,11 @@
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Citi Channel Online (720p)",
+      "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "ME24 Tamil (720p)",
