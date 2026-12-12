@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11 15:52 UTC",
-  "fingerprint": "05b13c5fc61a70cae4449f36666ea3c0",
+  "updated_at": "2026-12-12 07:54 UTC",
+  "fingerprint": "05a9f21d55ed4c11f7c5cd627bf5c9c2",
   "total": 1846,
-  "working": 1674,
-  "in_grace_period": 46,
-  "dead": 172,
-  "hd_channels": 666,
+  "working": 1671,
+  "in_grace_period": 16,
+  "dead": 175,
+  "hd_channels": 667,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 88,
-      "hd": 44
+      "working": 87,
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 34,
@@ -35,12 +35,12 @@
     "Gujarati": {
       "total": 48,
       "working": 44,
-      "hd": 19
+      "hd": 18
     },
     "Hindi": {
       "total": 715,
       "working": 644,
-      "hd": 235
+      "hd": 238
     },
     "Kannada": {
       "total": 69,
@@ -94,7 +94,7 @@
     },
     "Telugu": {
       "total": 182,
-      "working": 168,
+      "working": 166,
       "hd": 63
     },
     "Urdu": {
@@ -104,6 +104,11 @@
     }
   },
   "dead_channels": [
+    {
+      "name": "6 TV Telugu (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
+      "reason": "HTTP 404"
+    },
     {
       "name": "7S Music (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H7SMUSIC/index.m3u8",
@@ -243,6 +248,11 @@
       "name": "CVR English (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCVRNEWSENGLISH/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "CVR OM Spiritual (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/CVROM/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Dangal 2 (576p)",
@@ -468,6 +478,11 @@
       "name": "Jaihind TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HJAIHIND/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Jalsha Movies (1080p)",
+      "url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Jan TV (576p)",
