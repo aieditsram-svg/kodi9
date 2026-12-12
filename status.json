@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12 07:54 UTC",
-  "fingerprint": "05a9f21d55ed4c11f7c5cd627bf5c9c2",
+  "updated_at": "2026-12-12 23:32 UTC",
+  "fingerprint": "2b85ca072403445d43ad9bc9da17594e",
   "total": 1846,
   "working": 1671,
-  "in_grace_period": 16,
+  "in_grace_period": 24,
   "dead": 175,
   "hd_channels": 667,
   "languages": {
@@ -30,16 +30,16 @@
     "English": {
       "total": 140,
       "working": 128,
-      "hd": 53
+      "hd": 54
     },
     "Gujarati": {
       "total": 48,
       "working": 44,
-      "hd": 18
+      "hd": 19
     },
     "Hindi": {
       "total": 715,
-      "working": 644,
+      "working": 643,
       "hd": 238
     },
     "Kannada": {
@@ -74,13 +74,13 @@
     },
     "Other": {
       "total": 30,
-      "working": 21,
-      "hd": 12
+      "working": 22,
+      "hd": 13
     },
     "Punjabi": {
       "total": 161,
-      "working": 148,
-      "hd": 57
+      "working": 151,
+      "hd": 56
     },
     "Santali": {
       "total": 2,
@@ -94,8 +94,8 @@
     },
     "Telugu": {
       "total": 182,
-      "working": 166,
-      "hd": 63
+      "working": 163,
+      "hd": 62
     },
     "Urdu": {
       "total": 21,
@@ -223,6 +223,11 @@
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Calvary TV (1080p)",
+      "url": "https://5dd3981940faa.streamlock.net/calvarytv/calvarytv/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "CC NET (1080p)",
@@ -455,6 +460,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "HMTV (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/HMTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -468,6 +478,11 @@
       "name": "India News Punjab/Himachal (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HINDIANEWSPBHPJ&K/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "INews (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/INews/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "INews (576p)",
@@ -615,11 +630,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Namdhari (404p) [Not 24/7]",
-      "url": "https://namdhari.tv/live/sbs1.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "NDTV India (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -655,14 +665,14 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "News Hour (576p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlNEWSHOUR/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News Nation (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSNATION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "NewStar (576p)",
-      "url": "https://live.skystream.in/live/newsstar2924/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "NewsX World (576p)",
@@ -838,16 +848,6 @@
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "Tabbar Hits (576p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4TABBARHITS/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
-      "name": "Tabbar Hits (576p)",
-      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Tarang TV (576p)",
