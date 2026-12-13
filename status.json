@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12 23:32 UTC",
-  "fingerprint": "2b85ca072403445d43ad9bc9da17594e",
-  "total": 1846,
-  "working": 1671,
-  "in_grace_period": 24,
-  "dead": 175,
-  "hd_channels": 667,
+  "updated_at": "2026-12-13 10:14 UTC",
+  "fingerprint": "02d4650bc2bd9b61e4deb47bfbc78d2b",
+  "total": 1832,
+  "working": 1668,
+  "in_grace_period": 9,
+  "dead": 164,
+  "hd_channels": 666,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -13,12 +13,12 @@
       "hd": 14
     },
     "Bengali": {
-      "total": 100,
+      "total": 98,
       "working": 87,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
-      "total": 34,
+      "total": 33,
       "working": 31,
       "hd": 12
     },
@@ -33,17 +33,17 @@
       "hd": 54
     },
     "Gujarati": {
-      "total": 48,
+      "total": 47,
       "working": 44,
       "hd": 19
     },
     "Hindi": {
-      "total": 715,
-      "working": 643,
-      "hd": 238
+      "total": 711,
+      "working": 642,
+      "hd": 237
     },
     "Kannada": {
-      "total": 69,
+      "total": 68,
       "working": 63,
       "hd": 27
     },
@@ -53,12 +53,12 @@
       "hd": 1
     },
     "Malayalam": {
-      "total": 147,
-      "working": 132,
-      "hd": 55
+      "total": 145,
+      "working": 131,
+      "hd": 54
     },
     "Marathi": {
-      "total": 45,
+      "total": 44,
       "working": 43,
       "hd": 19
     },
@@ -73,12 +73,12 @@
       "hd": 12
     },
     "Other": {
-      "total": 30,
-      "working": 22,
-      "hd": 13
+      "total": 29,
+      "working": 23,
+      "hd": 14
     },
     "Punjabi": {
-      "total": 161,
+      "total": 160,
       "working": 151,
       "hd": 56
     },
@@ -88,13 +88,13 @@
       "hd": 1
     },
     "Tamil": {
-      "total": 163,
-      "working": 146,
-      "hd": 70
+      "total": 160,
+      "working": 145,
+      "hd": 69
     },
     "Telugu": {
-      "total": 182,
-      "working": 163,
+      "total": 179,
+      "working": 162,
       "hd": 62
     },
     "Urdu": {
@@ -170,24 +170,9 @@
       "reason": "RemoteDisconnected"
     },
     {
-      "name": "B4U Bhojpuri Plus (1080p)",
-      "url": "https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8",
-      "reason": "HTTP 504"
-    },
-    {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "B4U Movies (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass",
-      "reason": "RemoteDisconnected"
-    },
-    {
-      "name": "B4U Music (576p)",
-      "url": "http://66.102.126.10:8000/play/a01e/index.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "B4U Music (576p)",
@@ -223,11 +208,6 @@
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Calvary TV (1080p)",
-      "url": "https://5dd3981940faa.streamlock.net/calvarytv/calvarytv/playlist.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "CC NET (1080p)",
@@ -285,11 +265,6 @@
       "reason": "RemoteDisconnected"
     },
     {
-      "name": "DD Punjabi (576p)",
-      "url": "https://fta.ektv.in/live/177/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Dharsan TV (720p)",
       "url": "https://cable91tataplay.akamaized.net/live/dharshantv/index.m3u8",
       "reason": "HTTP 403"
@@ -343,11 +318,6 @@
       "name": "ETV Telugu HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVHD/index.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "FashionTV (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/943090988?profile=pass",
-      "reason": "RemoteDisconnected"
     },
     {
       "name": "FashionTV (576p)",
@@ -495,11 +465,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Jalsha Movies (1080p)",
-      "url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Jan TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HJANTV/index.m3u8",
       "reason": "HTTP 403"
@@ -523,11 +488,6 @@
       "name": "Kairali Arabia (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKAIRALIARABIA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Kalika TV (576p)",
-      "url": "http://server.applelive.in/kalikatv/kalikatv.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Kanak News (576p)",
@@ -660,11 +620,6 @@
       "reason": "URLError"
     },
     {
-      "name": "News Capital Market (1080p)",
-      "url": "https://newscapital.com/hls/stream.m3u8?token=Nc360PermanentSecureKey987",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News Hour (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWSHOUR/index.m3u8",
       "reason": "HTTP 404"
@@ -678,11 +633,6 @@
       "name": "NewsX World (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWSXWORLD/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Nickelodeon",
-      "url": "http://103.148.210.190:8000/play/a0zu",
-      "reason": "URLError"
     },
     {
       "name": "Peace of Mind TV (576p)",
@@ -820,6 +770,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
@@ -910,11 +865,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Win TV (576p)",
-      "url": "https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Zee Bangla HD (720p) [Geo-blocked]",
       "url": "https://tvsen6.aynaott.com/ZeeBangla/index.m3u8",
       "reason": "HTTP 404"
@@ -958,11 +908,6 @@
       "name": "Zee South Flix (1080p)",
       "url": "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Citi Channel Online (720p)",
-      "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "ME24 Tamil (720p)",
