@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-14 01:57 UTC",
-  "fingerprint": "1f4b516879ac5888db6411171475cd0a",
+  "updated_at": "2026-12-14 16:52 UTC",
+  "fingerprint": "35542d8d6de2c5e8542f35712935e3ae",
   "total": 1832,
   "working": 1668,
   "in_grace_period": 25,
   "dead": 164,
-  "hd_channels": 660,
+  "hd_channels": 667,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,12 +15,12 @@
     "Bengali": {
       "total": 98,
       "working": 87,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
       "working": 31,
-      "hd": 11
+      "hd": 12
     },
     "Chhattisgarhi": {
       "total": 4,
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 711,
       "working": 642,
-      "hd": 235
+      "hd": 237
     },
     "Kannada": {
       "total": 68,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 151,
+      "working": 150,
       "hd": 56
     },
     "Santali": {
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 145,
-      "hd": 67
+      "working": 146,
+      "hd": 70
     },
     "Telugu": {
       "total": 179,
@@ -575,11 +575,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "MNTV (1080p)",
-      "url": "https://mntv.livebox.co.in/mntvhls/live.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "MTV International (576p)",
       "url": "https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8",
       "reason": "HTTP 403"
@@ -802,6 +797,11 @@
     {
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
