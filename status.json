@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 10:22 UTC",
-  "fingerprint": "450cbc7d0723a2a69d03c941c394ad37",
+  "updated_at": "2026-12-17 16:44 UTC",
+  "fingerprint": "e9670c8133f940abcd0c8f8b6d60b46a",
   "total": 1832,
-  "working": 1631,
-  "in_grace_period": 23,
-  "dead": 201,
-  "hd_channels": 645,
+  "working": 1629,
+  "in_grace_period": 18,
+  "dead": 203,
+  "hd_channels": 647,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 85,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
@@ -35,12 +35,12 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 18
+      "hd": 17
     },
     "Hindi": {
       "total": 711,
-      "working": 638,
-      "hd": 233
+      "working": 637,
+      "hd": 234
     },
     "Kannada": {
       "total": 68,
@@ -60,7 +60,7 @@
     "Marathi": {
       "total": 44,
       "working": 40,
-      "hd": 17
+      "hd": 18
     },
     "Nepali": {
       "total": 6,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 150,
+      "working": 149,
       "hd": 54
     },
     "Santali": {
@@ -123,6 +123,11 @@
       "name": "9X Jhakaas (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H9XJHAKAAS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "9X Tashan (576p)",
+      "url": "https://tvsen6.aynaott.com/sMqhLN6n/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "24 News (576p)",
@@ -263,6 +268,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Dangal 2 (576p)",
+      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Girnar (576p)",
@@ -640,11 +650,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Nation News (720p)",
-      "url": "https://server.playontv.in/nationnews/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "NDTV India (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -653,6 +658,11 @@
       "name": "NDTV Rajasthan (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVRAJASTHAN/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "News 1 India (576p)",
@@ -790,11 +800,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Raatdin Bangla (720p)",
-      "url": "https://server.playontv.in/raatdinbangla/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Raj Musix Telugu (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlRAJMUSIXTELUGU/index.m3u8",
       "reason": "HTTP 403"
@@ -858,6 +863,11 @@
       "name": "Sangeet Bangla (576p)",
       "url": "http://103.165.93.31:8095/sangeetBangla/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sangeet Marathi (576p)",
