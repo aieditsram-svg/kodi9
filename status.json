@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 20:49 UTC",
-  "fingerprint": "5ae43d532c32b0bc3080d60361a62adc",
+  "updated_at": "2026-12-17 23:57 UTC",
+  "fingerprint": "0f1eb0b689edfd59e8a8cd77ab82d1fc",
   "total": 1832,
-  "working": 1630,
-  "in_grace_period": 14,
-  "dead": 202,
-  "hd_channels": 646,
+  "working": 1625,
+  "in_grace_period": 6,
+  "dead": 207,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -19,7 +19,7 @@
     },
     "Bhojpuri": {
       "total": 33,
-      "working": 32,
+      "working": 31,
       "hd": 12
     },
     "Chhattisgarhi": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 638,
+      "working": 636,
       "hd": 234
     },
     "Kannada": {
@@ -49,8 +49,8 @@
     },
     "Konkani": {
       "total": 3,
-      "working": 3,
-      "hd": 2
+      "working": 2,
+      "hd": 1
     },
     "Malayalam": {
       "total": 145,
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 150,
-      "hd": 55
+      "working": 149,
+      "hd": 54
     },
     "Santali": {
       "total": 2,
@@ -185,6 +185,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "B4U Bhojpuri (1080p)",
+      "url": "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
@@ -193,6 +198,11 @@
       "name": "B4U Music (576p)",
       "url": "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Bansal News (720p)",
+      "url": "https://8yzmq2gbdvax-hls-live.wmncdn.net/bansalnewstv1/live1.stream/playlist.m3u8",
+      "reason": "HTTP 401"
     },
     {
       "name": "Bansal News (576p)",
@@ -790,6 +800,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Q TV (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "R Plus Gold (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRPLUSGOLD/index.m3u8",
       "reason": "HTTP 403"
@@ -803,6 +818,11 @@
       "name": "Raj News Kannada (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRAJNEWSKANDA/index.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "RDX Goa (720p) [Geo-blocked]",
+      "url": "https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
+      "reason": "HTTP 401"
     },
     {
       "name": "Reporter TV (576p)",
@@ -967,6 +987,11 @@
     {
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
