@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16 23:30 UTC",
-  "fingerprint": "667bd7dd90e32e5cb31cbf2970ccad6a",
+  "updated_at": "2026-12-17 03:29 UTC",
+  "fingerprint": "58a84112f10b2806108e529987e07dd5",
   "total": 1832,
-  "working": 1633,
-  "in_grace_period": 18,
-  "dead": 199,
-  "hd_channels": 645,
+  "working": 1630,
+  "in_grace_period": 16,
+  "dead": 202,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -29,7 +29,7 @@
     },
     "English": {
       "total": 140,
-      "working": 128,
+      "working": 127,
       "hd": 55
     },
     "Gujarati": {
@@ -40,7 +40,7 @@
     "Hindi": {
       "total": 711,
       "working": 638,
-      "hd": 233
+      "hd": 234
     },
     "Kannada": {
       "total": 68,
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 151,
-      "hd": 55
+      "working": 150,
+      "hd": 54
     },
     "Santali": {
       "total": 2,
@@ -94,8 +94,8 @@
     },
     "Telugu": {
       "total": 179,
-      "working": 157,
-      "hd": 60
+      "working": 156,
+      "hd": 59
     },
     "Urdu": {
       "total": 21,
@@ -168,6 +168,11 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Anjali TV (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Middle East (576p)",
@@ -620,6 +625,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Mirror Now (720p)",
+      "url": "https://pubads.g.doubleclick.net/ssai/event/DXkHhH2QSnma-HnE3QJqlA/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Mojo TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8",
       "reason": "HTTP 403"
@@ -813,6 +823,11 @@
       "name": "Rupasi Bangla (576p)",
       "url": "https://tvsen6.aynaott.com/a4L7Tcqv/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "Saang (720p)",
+      "url": "https://samitaorigin.tangotv.in/SAANGTV/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sadhna Plus News (576p)",
