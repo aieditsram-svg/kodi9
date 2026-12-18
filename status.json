@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17 23:57 UTC",
-  "fingerprint": "0f1eb0b689edfd59e8a8cd77ab82d1fc",
+  "updated_at": "2026-12-18 04:09 UTC",
+  "fingerprint": "10d982aaf6e9c0f4b3e03bedd6ee5de2",
   "total": 1832,
-  "working": 1625,
-  "in_grace_period": 6,
-  "dead": 207,
+  "working": 1627,
+  "in_grace_period": 17,
+  "dead": 205,
   "hd_channels": 644,
   "languages": {
     "Assamese": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 636,
+      "working": 637,
       "hd": 234
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 120,
-      "hd": 47
+      "working": 121,
+      "hd": 48
     },
     "Marathi": {
       "total": 44,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 149,
+      "working": 150,
       "hd": 54
     },
     "Santali": {
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 138,
-      "hd": 65
+      "working": 137,
+      "hd": 64
     },
     "Telugu": {
       "total": 179,
@@ -582,7 +582,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -800,11 +800,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Q TV (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "R Plus Gold (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRPLUSGOLD/index.m3u8",
       "reason": "HTTP 403"
@@ -955,14 +950,14 @@
       "reason": "URLError"
     },
     {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "SVBC 2 (1080p)",
+      "url": "https://player.mslivestream.net/tamil/ac206e74d75b285755ee4924df87d951.sdp/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "SVBC 2 (576p)",
@@ -987,11 +982,6 @@
     {
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Tabbar Hits (576p)",
-      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
