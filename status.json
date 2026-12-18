@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18 20:44 UTC",
-  "fingerprint": "e8339747d46606568ea2a73bce356c5f",
+  "updated_at": "2026-12-18 23:55 UTC",
+  "fingerprint": "4fe0ef6c65cf0f52d58f1db0e4919ce6",
   "total": 1832,
-  "working": 1631,
-  "in_grace_period": 10,
-  "dead": 201,
-  "hd_channels": 647,
+  "working": 1629,
+  "in_grace_period": 16,
+  "dead": 203,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 637,
-      "hd": 233
+      "working": 635,
+      "hd": 232
     },
     "Kannada": {
       "total": 68,
@@ -273,6 +273,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "DD Arun Prabha (576p)",
+      "url": "https://fta.ektv.in/live/203/master.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Girnar (576p)",
@@ -533,6 +538,11 @@
       "name": "Kappa TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKAPPATV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "KBC News (1080p)",
+      "url": "https://stream.ottlive.co.in/kbcnews/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Kerala Today TV (1080p)",
