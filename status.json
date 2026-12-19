@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19 19:06 UTC",
-  "fingerprint": "6172b9f04aa5d55712a39ab58cb5ec23",
+  "updated_at": "2026-12-19 22:02 UTC",
+  "fingerprint": "e8a42733c43622187794c1f5b5733707",
   "total": 1833,
-  "working": 1620,
-  "in_grace_period": 17,
-  "dead": 213,
-  "hd_channels": 645,
+  "working": 1625,
+  "in_grace_period": 16,
+  "dead": 208,
+  "hd_channels": 647,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 711,
-      "working": 630,
+      "working": 632,
       "hd": 231
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 121,
-      "hd": 49
+      "working": 124,
+      "hd": 52
     },
     "Marathi": {
       "total": 44,
@@ -74,8 +74,8 @@
     },
     "Other": {
       "total": 29,
-      "working": 23,
-      "hd": 14
+      "working": 22,
+      "hd": 13
     },
     "Punjabi": {
       "total": 160,
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 138,
+      "working": 139,
       "hd": 66
     },
     "Telugu": {
@@ -168,11 +168,6 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Angel TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Middle East (576p)",
@@ -540,6 +535,11 @@
       "reason": "URLError"
     },
     {
+      "name": "K7 Keralam Channel (1080p)",
+      "url": "https://live.skystream.in/live/keralam2742/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "K News India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlKNEWSINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -602,7 +602,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -690,11 +690,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "News 1 India (576p)",
-      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -765,18 +760,8 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
-    },
-    {
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "Powran Media (720p) [Not 24/7]",
-      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -985,11 +970,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
       "name": "Suriyan TV (576p)",
       "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
       "reason": "URLError"
@@ -1008,11 +988,6 @@
       "name": "T News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HTNEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Taaza TV (576p)",
-      "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Taaza TV (576p)",
