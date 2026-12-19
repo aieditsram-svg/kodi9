@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18 23:55 UTC",
-  "fingerprint": "4fe0ef6c65cf0f52d58f1db0e4919ce6",
-  "total": 1832,
-  "working": 1629,
-  "in_grace_period": 16,
-  "dead": 203,
-  "hd_channels": 646,
+  "updated_at": "2026-12-19 03:35 UTC",
+  "fingerprint": "5385d6e0ef6f7a547e9bd739101bb790",
+  "total": 1833,
+  "working": 1631,
+  "in_grace_period": 21,
+  "dead": 202,
+  "hd_channels": 648,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -28,9 +28,9 @@
       "hd": 1
     },
     "English": {
-      "total": 140,
-      "working": 127,
-      "hd": 55
+      "total": 141,
+      "working": 128,
+      "hd": 56
     },
     "Gujarati": {
       "total": 47,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 123,
-      "hd": 50
+      "working": 124,
+      "hd": 51
     },
     "Marathi": {
       "total": 44,
@@ -582,7 +582,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -943,11 +943,6 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
