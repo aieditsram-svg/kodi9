@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 11:12 UTC",
-  "fingerprint": "fe3d98c867b95e8987933fc7a6c4dab8",
+  "updated_at": "2026-12-20 16:09 UTC",
+  "fingerprint": "387b54f8133073f5626e2d23f0a9884b",
   "total": 1834,
-  "working": 1625,
-  "in_grace_period": 22,
-  "dead": 209,
-  "hd_channels": 645,
+  "working": 1620,
+  "in_grace_period": 26,
+  "dead": 214,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 98,
-      "working": 86,
+      "working": 85,
       "hd": 44
     },
     "Bhojpuri": {
@@ -28,9 +28,9 @@
       "hd": 1
     },
     "English": {
-      "total": 142,
-      "working": 129,
-      "hd": 55
+      "total": 143,
+      "working": 130,
+      "hd": 56
     },
     "Gujarati": {
       "total": 47,
@@ -38,9 +38,9 @@
       "hd": 18
     },
     "Hindi": {
-      "total": 712,
-      "working": 631,
-      "hd": 231
+      "total": 713,
+      "working": 628,
+      "hd": 229
     },
     "Kannada": {
       "total": 68,
@@ -73,9 +73,9 @@
       "hd": 12
     },
     "Other": {
-      "total": 29,
-      "working": 23,
-      "hd": 14
+      "total": 26,
+      "working": 20,
+      "hd": 12
     },
     "Punjabi": {
       "total": 160,
@@ -93,9 +93,9 @@
       "hd": 66
     },
     "Telugu": {
-      "total": 179,
-      "working": 157,
-      "hd": 60
+      "total": 180,
+      "working": 158,
+      "hd": 61
     },
     "Urdu": {
       "total": 21,
@@ -113,6 +113,11 @@
       "name": "7S Music (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H7SMUSIC/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "7X Music (360p)",
+      "url": "https://cdn2.in/7xPunjabihls/live.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "9X Jalwa (576p)",
@@ -230,6 +235,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Bharat AtoZ (720p)",
+      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Bharat Express (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlBHARATEXPRESS/index.m3u8",
       "reason": "HTTP 403"
@@ -283,6 +293,11 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Dangal TV (576p)",
+      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -558,6 +573,11 @@
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Khushboo Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Knock Bhakti (1080p)",
@@ -972,6 +992,11 @@
     {
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
+      "reason": "URLError"
+    },
+    {
+      "name": "Steelbird Music (720p) [Not 24/7]",
+      "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
       "reason": "URLError"
     },
     {
