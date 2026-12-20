@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 05:43 UTC",
-  "fingerprint": "2cdd2e21c5d93c2976ba7bfa26fbdacb",
+  "updated_at": "2026-12-20 11:12 UTC",
+  "fingerprint": "fe3d98c867b95e8987933fc7a6c4dab8",
   "total": 1834,
-  "working": 1627,
-  "in_grace_period": 30,
-  "dead": 207,
-  "hd_channels": 649,
+  "working": 1625,
+  "in_grace_period": 22,
+  "dead": 209,
+  "hd_channels": 645,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 98,
-      "working": 85,
+      "working": 86,
       "hd": 44
     },
     "Bhojpuri": {
@@ -30,7 +30,7 @@
     "English": {
       "total": 142,
       "working": 129,
-      "hd": 56
+      "hd": 55
     },
     "Gujarati": {
       "total": 47,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 712,
-      "working": 635,
+      "working": 631,
       "hd": 231
     },
     "Kannada": {
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 124,
-      "hd": 52
+      "working": 123,
+      "hd": 50
     },
     "Marathi": {
       "total": 44,
       "working": 40,
-      "hd": 18
+      "hd": 17
     },
     "Nepali": {
       "total": 6,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 147,
+      "working": 149,
       "hd": 54
     },
     "Santali": {
@@ -257,11 +257,6 @@
     {
       "name": "CCV (480p)",
       "url": "https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Chardikla Time TV (1080p)",
-      "url": "https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -605,6 +600,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Manoranjan TV (576p)",
+      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Mantavya News (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlMANTAVYA24X7NEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -750,9 +750,19 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Periyar Vision (1080p)",
+      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
+      "reason": "HTTP 503"
+    },
+    {
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Powran Media (720p) [Not 24/7]",
+      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
+      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -910,6 +920,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -945,11 +965,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Sony Aath (1080p)",
-      "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Sony Aath (576p)",
       "url": "http://103.165.93.31:8095/sonyAath/index.m3u8",
       "reason": "URLError"
@@ -981,17 +996,17 @@
     },
     {
       "name": "Taaza TV (576p)",
+      "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Taaza TV (576p)",
       "url": "https://tvsen7.aynaott.com/TaazaTV/index.m3u8",
       "reason": "HTTP 403"
     },
     {
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Tabbar Hits (576p)",
-      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1057,11 +1072,6 @@
     {
       "name": "VCV (720p) [Not 24/7]",
       "url": "https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Vision (576p)",
-      "url": "http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8",
       "reason": "HTTP 404"
     },
     {
