@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 20:00 UTC",
-  "fingerprint": "4cf6a66dc3d0ad3b48e2d78dd7a05948",
+  "updated_at": "2026-12-20 23:15 UTC",
+  "fingerprint": "a7316ae1499562e54ce747b8631ade63",
   "total": 1834,
-  "working": 1623,
-  "in_grace_period": 16,
-  "dead": 211,
-  "hd_channels": 643,
+  "working": 1621,
+  "in_grace_period": 14,
+  "dead": 213,
+  "hd_channels": 642,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 86,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 630,
+      "working": 628,
       "hd": 229
     },
     "Kannada": {
@@ -235,6 +235,16 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Bharat24 (576p)",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVBHARAT24/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Bharat24 (576p)",
+      "url": "https://streams.tangotv.in/BHARAT24/ORIGIN/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Bharat AtoZ (720p)",
       "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
       "reason": "HTTP 404"
@@ -295,11 +305,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Dangal TV (576p)",
-      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "DD Arun Prabha (576p)",
       "url": "https://fta.ektv.in/live/203/master.m3u8",
       "reason": "HTTP 404"
@@ -307,6 +312,11 @@
     {
       "name": "DD Girnar (576p)",
       "url": "https://fta.ektv.in/live/368/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "DD Kashir (576p)",
+      "url": "https://fta.ektv.in/live/248/master.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -607,16 +617,11 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan TV (576p)",
       "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Manoranjan TV (576p)",
-      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -803,6 +808,11 @@
       "name": "PTC News (576p) [Geo-blocked]",
       "url": "https://ptc.cdn.runn.tv/ptc_newsCDN/master/playlist.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Public First (576p)",
+      "url": "https://samitaorigin.tangotv.in/PUBLICFIRST/SAMITAORIGIN/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Public Music (576p)",
