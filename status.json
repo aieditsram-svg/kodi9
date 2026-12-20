@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 00:46 UTC",
-  "fingerprint": "78a1c081e5d74dfcf7f24e437c689a7a",
+  "updated_at": "2026-12-20 05:43 UTC",
+  "fingerprint": "2cdd2e21c5d93c2976ba7bfa26fbdacb",
   "total": 1834,
-  "working": 1623,
-  "in_grace_period": 12,
-  "dead": 211,
-  "hd_channels": 643,
+  "working": 1627,
+  "in_grace_period": 30,
+  "dead": 207,
+  "hd_channels": 649,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 85,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
@@ -35,7 +35,7 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 17
+      "hd": 18
     },
     "Hindi": {
       "total": 712,
@@ -74,8 +74,8 @@
     },
     "Other": {
       "total": 29,
-      "working": 22,
-      "hd": 13
+      "working": 23,
+      "hd": 14
     },
     "Punjabi": {
       "total": 160,
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 136,
-      "hd": 63
+      "working": 139,
+      "hd": 66
     },
     "Telugu": {
       "total": 179,
@@ -535,11 +535,6 @@
       "reason": "URLError"
     },
     {
-      "name": "K7 Keralam Channel (1080p)",
-      "url": "https://live.skystream.in/live/keralam2742/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "K News India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlKNEWSINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -810,16 +805,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Raj Digital Plus (1080p)",
-      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Raj Musix Tamil (1080p)",
-      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Raj Musix Telugu (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlRAJMUSIXTELUGU/index.m3u8",
       "reason": "HTTP 403"
@@ -827,11 +812,6 @@
     {
       "name": "Raj News Kannada (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRAJNEWSKANDA/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Raj TV (1080p)",
-      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8",
       "reason": "HTTP 404"
     },
     {
