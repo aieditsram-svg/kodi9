@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19 22:02 UTC",
-  "fingerprint": "e8a42733c43622187794c1f5b5733707",
-  "total": 1833,
-  "working": 1625,
-  "in_grace_period": 16,
-  "dead": 208,
-  "hd_channels": 647,
+  "updated_at": "2026-12-20 00:46 UTC",
+  "fingerprint": "78a1c081e5d74dfcf7f24e437c689a7a",
+  "total": 1834,
+  "working": 1623,
+  "in_grace_period": 12,
+  "dead": 211,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 85,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 33,
@@ -28,8 +28,8 @@
       "hd": 1
     },
     "English": {
-      "total": 141,
-      "working": 128,
+      "total": 142,
+      "working": 129,
       "hd": 56
     },
     "Gujarati": {
@@ -38,8 +38,8 @@
       "hd": 17
     },
     "Hindi": {
-      "total": 711,
-      "working": 632,
+      "total": 712,
+      "working": 635,
       "hd": 231
     },
     "Kannada": {
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 149,
+      "working": 147,
       "hd": 54
     },
     "Santali": {
@@ -89,8 +89,8 @@
     },
     "Tamil": {
       "total": 160,
-      "working": 139,
-      "hd": 66
+      "working": 136,
+      "hd": 63
     },
     "Telugu": {
       "total": 179,
@@ -260,6 +260,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "Chardikla Time TV (1080p)",
+      "url": "https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Chardikla Time TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlCHARDIKALATIMETV/index.m3u8",
       "reason": "HTTP 403"
@@ -283,11 +288,6 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal 2 (576p)",
-      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -602,7 +602,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -715,11 +715,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "News 24 (576p)",
-      "url": "http://tvsen5.aynascope.net/News24/index.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "News Hour (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWSHOUR/index.m3u8",
       "reason": "HTTP 404"
@@ -815,6 +810,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Raj Digital Plus (1080p)",
+      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Raj Musix Tamil (1080p)",
+      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Raj Musix Telugu (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlRAJMUSIXTELUGU/index.m3u8",
       "reason": "HTTP 403"
@@ -822,6 +827,11 @@
     {
       "name": "Raj News Kannada (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRAJNEWSKANDA/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Raj TV (1080p)",
+      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -997,6 +1007,11 @@
     {
       "name": "Tabbar Hits (576p)",
       "url": "https://fta.ektv.in/live/179/master.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Tabbar Hits (576p)",
+      "url": "https://streams.tangotv.in/TABBARHITS/ORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
