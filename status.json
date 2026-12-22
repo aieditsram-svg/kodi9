@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22 00:59 UTC",
-  "fingerprint": "2d04dc42d19865b1fb90b9ac64ddf625",
+  "updated_at": "2026-12-22 07:27 UTC",
+  "fingerprint": "28c136cc53729d14427fe8b256e8efbf",
   "total": 1834,
   "working": 1604,
-  "in_grace_period": 14,
+  "in_grace_period": 40,
   "dead": 230,
-  "hd_channels": 645,
+  "hd_channels": 648,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 82,
-      "hd": 43
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 33,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 618,
-      "hd": 232
+      "working": 617,
+      "hd": 233
     },
     "Kannada": {
       "total": 68,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 123,
-      "hd": 50
+      "working": 124,
+      "hd": 51
     },
     "Marathi": {
       "total": 44,
@@ -657,7 +657,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -800,6 +800,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "News Nation 81 (1080p)",
+      "url": "https://live.newsnation81.com/newsnation81/newsnation81/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News State UP & UK (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWSSTATEUPUK/index.m3u8",
       "reason": "HTTP 404"
@@ -832,7 +837,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 503"
     },
     {
       "name": "Powervision TV (576p)",
@@ -1068,11 +1073,6 @@
       "name": "Steelbird Music (720p) [Not 24/7]",
       "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
       "reason": "URLError"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
