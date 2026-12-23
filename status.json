@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23 06:39 UTC",
-  "fingerprint": "86f7db4ee7d3256c5db6ab76f1f4fd41",
-  "total": 1833,
-  "working": 1614,
-  "in_grace_period": 12,
-  "dead": 219,
+  "updated_at": "2026-12-23 14:20 UTC",
+  "fingerprint": "725eae7f4abcc99dfb5b04543390e192",
+  "total": 1835,
+  "working": 1620,
+  "in_grace_period": 28,
+  "dead": 215,
   "hd_channels": 643,
   "languages": {
     "Assamese": {
@@ -13,9 +13,9 @@
       "hd": 14
     },
     "Bengali": {
-      "total": 98,
-      "working": 85,
-      "hd": 43
+      "total": 100,
+      "working": 87,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -28,23 +28,23 @@
       "hd": 1
     },
     "English": {
-      "total": 143,
-      "working": 130,
-      "hd": 56
+      "total": 145,
+      "working": 132,
+      "hd": 57
     },
     "Gujarati": {
       "total": 47,
-      "working": 42,
-      "hd": 18
+      "working": 43,
+      "hd": 17
     },
     "Hindi": {
-      "total": 713,
-      "working": 631,
-      "hd": 232
+      "total": 715,
+      "working": 635,
+      "hd": 234
     },
     "Kannada": {
-      "total": 68,
-      "working": 60,
+      "total": 70,
+      "working": 62,
       "hd": 25
     },
     "Konkani": {
@@ -53,13 +53,13 @@
       "hd": 1
     },
     "Malayalam": {
-      "total": 145,
-      "working": 120,
+      "total": 147,
+      "working": 121,
       "hd": 50
     },
     "Marathi": {
-      "total": 44,
-      "working": 39,
+      "total": 45,
+      "working": 40,
       "hd": 17
     },
     "Nepali": {
@@ -88,14 +88,14 @@
       "hd": 1
     },
     "Tamil": {
-      "total": 160,
-      "working": 139,
-      "hd": 66
+      "total": 162,
+      "working": 141,
+      "hd": 67
     },
     "Telugu": {
-      "total": 180,
-      "working": 157,
-      "hd": 60
+      "total": 182,
+      "working": 161,
+      "hd": 62
     },
     "Urdu": {
       "total": 21,
@@ -105,19 +105,9 @@
   },
   "dead_channels": [
     {
-      "name": "6 TV Telugu (576p)",
-      "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "7S Music (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H7SMUSIC/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "7X Music (360p)",
-      "url": "https://cdn2.in/7xPunjabihls/live.m3u8",
-      "reason": "URLError"
     },
     {
       "name": "9X Jalwa (1080p)",
@@ -305,18 +295,13 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Dangal 2 (576p)",
-      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
+      "name": "Dangal TV (576p)",
+      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
       "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
       "url": "https://fta.ektv.in/live/203/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "DD Girnar (576p)",
-      "url": "https://fta.ektv.in/live/368/master.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -660,11 +645,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Metro TV (1080p)",
-      "url": "https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "MH One Movies (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8",
       "reason": "HTTP 403"
@@ -787,7 +767,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 503"
     },
     {
       "name": "Powervision TV (576p)",
@@ -797,7 +777,7 @@
     {
       "name": "Powran Media (720p) [Not 24/7]",
       "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -997,7 +977,7 @@
     {
       "name": "Sony Aath (1080p)",
       "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Sony Aath (576p)",
@@ -1015,9 +995,9 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Steelbird Music (720p) [Not 24/7]",
-      "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
-      "reason": "URLError"
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
