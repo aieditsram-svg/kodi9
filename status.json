@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23 14:20 UTC",
-  "fingerprint": "725eae7f4abcc99dfb5b04543390e192",
+  "updated_at": "2026-12-23 20:00 UTC",
+  "fingerprint": "d8c50c47da1b809a575463f16f15bdcb",
   "total": 1835,
   "working": 1620,
-  "in_grace_period": 28,
+  "in_grace_period": 14,
   "dead": 215,
   "hd_channels": 643,
   "languages": {
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 87,
-      "hd": 44
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,13 +39,13 @@
     },
     "Hindi": {
       "total": 715,
-      "working": 635,
+      "working": 636,
       "hd": 234
     },
     "Kannada": {
       "total": 70,
       "working": 62,
-      "hd": 25
+      "hd": 26
     },
     "Konkani": {
       "total": 3,
@@ -94,7 +94,7 @@
     },
     "Telugu": {
       "total": 182,
-      "working": 161,
+      "working": 160,
       "hd": 62
     },
     "Urdu": {
@@ -295,11 +295,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Dangal TV (576p)",
-      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "DD Arun Prabha (576p)",
       "url": "https://fta.ektv.in/live/203/master.m3u8",
       "reason": "HTTP 404"
@@ -473,6 +468,11 @@
       "name": "Hindi Khabar (576p) [Geo-blocked]",
       "url": "https://tvsen7.aynaott.com/HindiKhabar/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Hindu Dharmam (576p)",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "HMTV (576p)",
@@ -767,7 +767,7 @@
     {
       "name": "Periyar Vision (1080p)",
       "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
+      "reason": "HTTP 403"
     },
     {
       "name": "Powervision TV (576p)",
@@ -777,7 +777,7 @@
     {
       "name": "Powran Media (720p) [Not 24/7]",
       "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 503"
+      "reason": "TimeoutError"
     },
     {
       "name": "Prameya News7 (576p)",
