@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23 00:50 UTC",
-  "fingerprint": "cb126998f80a33f64406bcbf166ff4a2",
+  "updated_at": "2026-12-23 06:39 UTC",
+  "fingerprint": "86f7db4ee7d3256c5db6ab76f1f4fd41",
   "total": 1833,
   "working": 1614,
-  "in_grace_period": 17,
+  "in_grace_period": 12,
   "dead": 219,
   "hd_channels": 643,
   "languages": {
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 98,
       "working": 85,
-      "hd": 42
+      "hd": 43
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 629,
-      "hd": 230
+      "working": 631,
+      "hd": 232
     },
     "Kannada": {
       "total": 68,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 121,
-      "hd": 51
+      "working": 120,
+      "hd": 50
     },
     "Marathi": {
       "total": 44,
@@ -74,8 +74,8 @@
     },
     "Other": {
       "total": 26,
-      "working": 20,
-      "hd": 12
+      "working": 19,
+      "hd": 11
     },
     "Punjabi": {
       "total": 160,
@@ -95,7 +95,7 @@
     "Telugu": {
       "total": 180,
       "working": 157,
-      "hd": 61
+      "hd": 60
     },
     "Urdu": {
       "total": 21,
@@ -258,11 +258,6 @@
       "name": "Bharat Samachar (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBHARATSAMACHAR/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Bharat Samachar (576p)",
-      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "BRK News (576p)",
@@ -790,6 +785,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Periyar Vision (1080p)",
+      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
@@ -797,7 +797,7 @@
     {
       "name": "Powran Media (720p) [Not 24/7]",
       "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 503"
+      "reason": "HTTP 403"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -1090,11 +1090,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "TNP News (1080p)",
-      "url": "https://stream.ottlive.co.in/tnpnews/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
       "url": "https://deltatesttatasky.akamaized.net/out/i/968284.m3u8",
       "reason": "HTTP 403"
@@ -1183,6 +1178,11 @@
       "name": "Zee Uttar Pradesh/Uttarakhand (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlZEEUPUK/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Citi Channel Online (720p)",
+      "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "ME24 Tamil (720p)",
