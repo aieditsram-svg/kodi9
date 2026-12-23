@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22 20:52 UTC",
-  "fingerprint": "f8d2a5225cb83e32580261d1c3ea0ebc",
-  "total": 1834,
-  "working": 1620,
-  "in_grace_period": 39,
-  "dead": 214,
-  "hd_channels": 637,
+  "updated_at": "2026-12-23 00:50 UTC",
+  "fingerprint": "cb126998f80a33f64406bcbf166ff4a2",
+  "total": 1833,
+  "working": 1614,
+  "in_grace_period": 17,
+  "dead": 219,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,11 +14,11 @@
     },
     "Bengali": {
       "total": 98,
-      "working": 84,
+      "working": 85,
       "hd": 42
     },
     "Bhojpuri": {
-      "total": 33,
+      "total": 32,
       "working": 31,
       "hd": 12
     },
@@ -30,7 +30,7 @@
     "English": {
       "total": 143,
       "working": 130,
-      "hd": 55
+      "hd": 56
     },
     "Gujarati": {
       "total": 47,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 713,
-      "working": 631,
-      "hd": 228
+      "working": 629,
+      "hd": 230
     },
     "Kannada": {
       "total": 68,
@@ -54,7 +54,7 @@
     },
     "Malayalam": {
       "total": 145,
-      "working": 123,
+      "working": 121,
       "hd": 51
     },
     "Marathi": {
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 148,
-      "hd": 52
+      "working": 146,
+      "hd": 54
     },
     "Santali": {
       "total": 2,
@@ -94,8 +94,8 @@
     },
     "Telugu": {
       "total": 180,
-      "working": 158,
-      "hd": 60
+      "working": 157,
+      "hd": 61
     },
     "Urdu": {
       "total": 21,
@@ -200,6 +200,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Asianet Cinema (576p)",
+      "url": "https://b-tr1.planetcast.in/asianet/master.m3u8",
+      "reason": "HTTP 401"
+    },
+    {
       "name": "Asianet Middle East (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HASIANETMIDDLEEAST/index.m3u8",
       "reason": "HTTP 403"
@@ -213,11 +218,6 @@
       "name": "Ayush TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlAYUSHTV/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "B4U Bhojpuri (1080p)",
-      "url": "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
@@ -622,7 +622,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -665,6 +665,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Metro TV (1080p)",
+      "url": "https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "MH One Movies (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8",
       "reason": "HTTP 403"
@@ -692,6 +697,16 @@
     {
       "name": "N Vision (1080p)",
       "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "Namdhari (404p) [Not 24/7]",
+      "url": "https://namdhari.tv/live/sbs1.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Namdhari TV (576p)",
+      "url": "https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8",
       "reason": "TimeoutError"
     },
     {
@@ -782,7 +797,7 @@
     {
       "name": "Powran Media (720p) [Not 24/7]",
       "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 403"
+      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
@@ -905,11 +920,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Sangeet Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Sangeet Marathi (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8",
       "reason": "HTTP 403"
@@ -928,6 +938,11 @@
       "name": "Sathiyam TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSATHIYAMTV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Shalom (576p)",
+      "url": "https://b-tr1.planetcast.in/ShalomGlobal/master.m3u8",
+      "reason": "HTTP 401"
     },
     {
       "name": "Shekinah TV (576p)",
@@ -993,6 +1008,11 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "SRK TV (1080p)",
+      "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Steelbird Music (720p) [Not 24/7]",
@@ -1068,6 +1088,11 @@
       "name": "TNP News (1080p)",
       "url": "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8",
       "reason": "TimeoutError"
+    },
+    {
+      "name": "TNP News (1080p)",
+      "url": "https://stream.ottlive.co.in/tnpnews/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
