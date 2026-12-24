@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24 05:57 UTC",
-  "fingerprint": "3b4103b0d816b0ed45be9c0f7808b3c2",
+  "updated_at": "2026-12-24 13:19 UTC",
+  "fingerprint": "42cc25e71851a7b19bbffff82e314085",
   "total": 1835,
-  "working": 1614,
-  "in_grace_period": 17,
-  "dead": 221,
-  "hd_channels": 640,
+  "working": 1623,
+  "in_grace_period": 25,
+  "dead": 212,
+  "hd_channels": 645,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 86,
-      "hd": 43
+      "working": 87,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 715,
-      "working": 632,
-      "hd": 232
+      "working": 636,
+      "hd": 233
     },
     "Kannada": {
       "total": 70,
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 122,
-      "hd": 51
+      "working": 124,
+      "hd": 52
     },
     "Marathi": {
       "total": 45,
       "working": 40,
-      "hd": 16
+      "hd": 17
     },
     "Nepali": {
       "total": 6,
@@ -79,12 +79,12 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 146,
+      "working": 148,
       "hd": 54
     },
     "Santali": {
       "total": 2,
-      "working": 1,
+      "working": 2,
       "hd": 1
     },
     "Tamil": {
@@ -95,7 +95,7 @@
     "Telugu": {
       "total": 182,
       "working": 160,
-      "hd": 61
+      "hd": 62
     },
     "Urdu": {
       "total": 21,
@@ -170,11 +170,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "AJ Net News (576p)",
-      "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -242,11 +237,6 @@
     {
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Bharat AtoZ (720p)",
-      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -585,11 +575,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "KTV Bangla (720p)",
-      "url": "https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Laxmi TV Gujarati (576p)",
       "url": "http://27.124.71.27/Sun_Bangla/index.m3u8",
       "reason": "HTTP 404"
@@ -617,7 +602,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -692,16 +677,6 @@
     {
       "name": "N Vision (1080p)",
       "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
-      "name": "Namdhari (404p) [Not 24/7]",
-      "url": "https://namdhari.tv/live/sbs1.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Namdhari TV (576p)",
-      "url": "https://samitaorigin.tangotv.in/NAMDHARICHANNEL/SAMITAORIGIN/index.m3u8",
       "reason": "TimeoutError"
     },
     {
@@ -955,16 +930,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -1023,11 +988,6 @@
       "name": "Steelbird Music (720p) [Not 24/7]",
       "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
@@ -1093,11 +1053,6 @@
       "name": "Times Now Navbharat (1080p) [Geo-blocked]",
       "url": "https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/navbharat/navbharat_master.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "TNP News (1080p)",
-      "url": "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
