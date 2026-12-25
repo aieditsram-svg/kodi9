@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-24 23:45 UTC",
-  "fingerprint": "ea1d1d0a982737b5ffdb0760178eb2d7",
+  "updated_at": "2026-12-25 03:25 UTC",
+  "fingerprint": "07a097920af1ab6e946feefdff21142e",
   "total": 72,
   "working": 66,
-  "in_grace_period": 1,
+  "in_grace_period": 0,
   "dead": 6,
-  "hd_channels": 51,
+  "hd_channels": 52,
   "languages": {
     "Telugu": {
       "total": 72,
       "working": 66,
-      "hd": 51
+      "hd": 52
     }
   },
   "dead_channels": [
