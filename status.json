@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25 17:28 UTC",
-  "fingerprint": "cba28d61099708ca3d96d1940e4f3c3c",
+  "updated_at": "2026-12-25 22:05 UTC",
+  "fingerprint": "6fa11df9dd1ebbc41debd4b36e86b6d2",
   "total": 1837,
-  "working": 1615,
-  "in_grace_period": 8,
-  "dead": 222,
-  "hd_channels": 642,
+  "working": 1619,
+  "in_grace_period": 13,
+  "dead": 218,
+  "hd_channels": 643,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 86,
-      "hd": 44
+      "working": 87,
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 717,
-      "working": 633,
+      "working": 636,
       "hd": 232
     },
     "Kannada": {
@@ -330,11 +330,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Dhoom Music (576p)",
-      "url": "https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Enterr 10 Bangla (576p)",
       "url": "http://103.165.93.31:8095/enter10Bangla/index.m3u8",
       "reason": "URLError"
@@ -448,11 +443,6 @@
       "name": "Goldmines Bollywood",
       "url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/tracks-v2a1/mono.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Goldmines Movies (576p)",
-      "url": "https://tvsen3.aynaott.com/5CGfPvGp/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Good News Today (720p)",
@@ -675,6 +665,11 @@
       "reason": "TimeoutError"
     },
     {
+      "name": "ME24 Tamil (720p)",
+      "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
       "name": "Mercy TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMERCYTV/index.m3u8",
       "reason": "HTTP 403"
@@ -725,18 +720,8 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Network 10 (576p)",
-      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "News 1 India (576p)",
-      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1198,11 +1183,6 @@
       "name": "Zee Uttar Pradesh/Uttarakhand (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlZEEUPUK/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "ME24 Tamil (720p)",
-      "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
