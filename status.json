@@ -1,21 +1,106 @@
 {
-  "updated_at": "2026-12-25 10:56 UTC",
-  "fingerprint": "3026050504a14c138be482bf487ed20b",
-  "total": 1835,
-  "working": 1595,
-  "in_grace_period": 1,
-  "dead": 240,
-  "hd_channels": 636,
+  "updated_at": "2026-12-25 17:28 UTC",
+  "fingerprint": "cba28d61099708ca3d96d1940e4f3c3c",
+  "total": 1837,
+  "working": 1615,
+  "in_grace_period": 8,
+  "dead": 222,
+  "hd_channels": 642,
   "languages": {
+    "Assamese": {
+      "total": 44,
+      "working": 43,
+      "hd": 14
+    },
+    "Bengali": {
+      "total": 100,
+      "working": 86,
+      "hd": 44
+    },
+    "Bhojpuri": {
+      "total": 32,
+      "working": 31,
+      "hd": 12
+    },
+    "Chhattisgarhi": {
+      "total": 4,
+      "working": 4,
+      "hd": 1
+    },
+    "English": {
+      "total": 147,
+      "working": 132,
+      "hd": 59
+    },
+    "Gujarati": {
+      "total": 47,
+      "working": 42,
+      "hd": 17
+    },
+    "Hindi": {
+      "total": 717,
+      "working": 633,
+      "hd": 232
+    },
+    "Kannada": {
+      "total": 70,
+      "working": 62,
+      "hd": 26
+    },
+    "Konkani": {
+      "total": 3,
+      "working": 2,
+      "hd": 1
+    },
+    "Malayalam": {
+      "total": 147,
+      "working": 120,
+      "hd": 49
+    },
+    "Marathi": {
+      "total": 45,
+      "working": 40,
+      "hd": 17
+    },
+    "Nepali": {
+      "total": 6,
+      "working": 6,
+      "hd": 3
+    },
+    "Odia": {
+      "total": 33,
+      "working": 29,
+      "hd": 12
+    },
     "Other": {
-      "total": 1763,
-      "working": 1529,
-      "hd": 588
+      "total": 26,
+      "working": 20,
+      "hd": 12
+    },
+    "Punjabi": {
+      "total": 160,
+      "working": 148,
+      "hd": 54
+    },
+    "Santali": {
+      "total": 2,
+      "working": 2,
+      "hd": 1
+    },
+    "Tamil": {
+      "total": 162,
+      "working": 140,
+      "hd": 67
     },
     "Telugu": {
-      "total": 72,
-      "working": 66,
-      "hd": 48
+      "total": 182,
+      "working": 160,
+      "hd": 62
+    },
+    "Urdu": {
+      "total": 21,
+      "working": 18,
+      "hd": 6
     }
   },
   "dead_channels": [
@@ -140,11 +225,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "B4U Kadak (576p)",
-      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "B4U Music (576p)",
       "url": "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
       "reason": "TimeoutError"
@@ -162,7 +242,7 @@
     {
       "name": "Bhagyam TV (576p) [Not 24/7]",
       "url": "https://bhagyam.iptv.pics/bhagyam/index.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Bhakti Play (1080p)",
@@ -215,11 +295,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Colors Cineplex (576p)",
-      "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8",
-      "reason": "HTTP 503"
-    },
-    {
       "name": "CTVN AKD Plus (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCTVNAKDPLUS/index.m3u8",
       "reason": "HTTP 403"
@@ -233,11 +308,6 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal TV (576p)",
-      "url": "https://tvsen3.aynaott.com/qPNg4LJK/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "DD Arun Prabha (576p)",
@@ -345,11 +415,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Fast1 (576p)",
-      "url": "https://samitaorigin.tangotv.in/FAST1/SAMITAORIGIN/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "First India News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H1STINDIANEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -363,16 +428,6 @@
       "name": "Food Food (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HFOODFOOD/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Gangaur TV (1080p)",
-      "url": "https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8",
-      "reason": "URLError"
-    },
-    {
-      "name": "Globe TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Goldmines 2 (576p)",
@@ -500,19 +555,9 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Jeevan TV (576p)",
-      "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/JeevanTV.m3u8",
-      "reason": "HTTP 503"
-    },
-    {
       "name": "Jinvani Channel (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HJINVANI/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Jonack (576p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4JONAKTV/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Joy TV (576p)",
@@ -528,11 +573,6 @@
       "name": "Kairali Arabia (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKAIRALIARABIA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Kalaignar Seithigal (576p)",
-      "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Kanak News (576p)",
@@ -598,11 +638,6 @@
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
       "reason": "HTTP 400"
-    },
-    {
-      "name": "Malappuram Cable Vision (1080p)",
-      "url": "http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -680,11 +715,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "NDTV India (720p)",
-      "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTVIndia.m3u8",
-      "reason": "HTTP 503"
-    },
-    {
       "name": "NDTV India (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "reason": "HTTP 403"
@@ -757,11 +787,6 @@
     {
       "name": "Non Stop Bharat (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "OM TV (576p)",
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -840,11 +865,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Q TV (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "R Plus Gold (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HRPLUSGOLD/index.m3u8",
       "reason": "HTTP 403"
@@ -888,16 +908,6 @@
       "name": "Sadhna Plus News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSADHNAPLUSNEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Sadvidya TV (720p)",
-      "url": "https://server.thelegitpro.in/sadvidya/sadvidya/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Sadvidya TV (720p)",
-      "url": "https://stream.ottlive.co.in/sadvidya/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Sahana News (576p)",
@@ -1125,11 +1135,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Vendhar TV (576p)",
-      "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/VendharTV.m3u8",
-      "reason": "HTTP 503"
-    },
-    {
       "name": "Vissa TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8",
       "reason": "HTTP 403"
@@ -1195,19 +1200,9 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "NDTV India (576p)",
-      "url": "http://58.147.140.106:8000/play/a0fn/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "ME24 Tamil (720p)",
       "url": "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8",
       "reason": "TimeoutError"
-    },
-    {
-      "name": "Disney International HD (1080p)",
-      "url": "http://58.147.140.106:8000/play/a0bi/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Asianet News Telugu Ⓨ",
