@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 19:29 UTC",
-  "fingerprint": "136efd0613d9233e5a3b6331c67d488f",
+  "updated_at": "2026-12-26 22:57 UTC",
+  "fingerprint": "720180dae26eff452dfb6547c6483d79",
   "total": 1837,
   "working": 1621,
-  "in_grace_period": 15,
+  "in_grace_period": 30,
   "dead": 216,
   "hd_channels": 644,
   "languages": {
@@ -188,11 +188,6 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Angel TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Cinema (576p)",
@@ -493,6 +488,11 @@
       "name": "HNN 24x7 (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Hosanna TV (720p)",
+      "url": "https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8",
+      "reason": "URLError"
     },
     {
       "name": "IBC 24 (576p)",
