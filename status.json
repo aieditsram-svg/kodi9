@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25 22:05 UTC",
-  "fingerprint": "6fa11df9dd1ebbc41debd4b36e86b6d2",
+  "updated_at": "2026-12-26 02:15 UTC",
+  "fingerprint": "811d490ca38d232d9eedad409c10b2d8",
   "total": 1837,
-  "working": 1619,
-  "in_grace_period": 13,
-  "dead": 218,
-  "hd_channels": 643,
+  "working": 1618,
+  "in_grace_period": 19,
+  "dead": 219,
+  "hd_channels": 642,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 87,
-      "hd": 45
+      "working": 86,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -84,7 +84,7 @@
     },
     "Santali": {
       "total": 2,
-      "working": 2,
+      "working": 1,
       "hd": 1
     },
     "Tamil": {
@@ -598,6 +598,11 @@
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "KTV Bangla (720p)",
+      "url": "https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Laxmi TV Gujarati (576p)",
