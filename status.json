@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26 15:18 UTC",
-  "fingerprint": "e89f4ee13120784ea95e0239c7c798ad",
+  "updated_at": "2026-12-26 19:29 UTC",
+  "fingerprint": "136efd0613d9233e5a3b6331c67d488f",
   "total": 1837,
-  "working": 1620,
+  "working": 1621,
   "in_grace_period": 15,
-  "dead": 217,
+  "dead": 216,
   "hd_channels": 644,
   "languages": {
     "Assamese": {
@@ -35,11 +35,11 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 17
+      "hd": 16
     },
     "Hindi": {
       "total": 717,
-      "working": 635,
+      "working": 636,
       "hd": 233
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 121,
-      "hd": 49
+      "working": 122,
+      "hd": 50
     },
     "Marathi": {
       "total": 45,
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 140,
+      "working": 139,
       "hd": 67
     },
     "Telugu": {
@@ -188,6 +188,11 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Angel TV (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Cinema (576p)",
@@ -298,11 +303,6 @@
       "name": "Dangal 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HDANGAL2/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Dangal 2 (576p)",
-      "url": "https://tvsen3.aynaott.com/8KfZvBYS/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Dangal TV (576p)",
@@ -803,11 +803,6 @@
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Powran Media (720p) [Not 24/7]",
-      "url": "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Prameya News7 (576p)",
