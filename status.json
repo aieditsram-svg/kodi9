@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26 08:44 UTC",
-  "fingerprint": "4476b399177c5d935662ef4236e5fb80",
+  "updated_at": "2026-12-26 15:18 UTC",
+  "fingerprint": "e89f4ee13120784ea95e0239c7c798ad",
   "total": 1837,
-  "working": 1616,
-  "in_grace_period": 29,
-  "dead": 221,
-  "hd_channels": 642,
+  "working": 1620,
+  "in_grace_period": 15,
+  "dead": 217,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 86,
+      "working": 87,
       "hd": 45
     },
     "Bhojpuri": {
@@ -29,7 +29,7 @@
     },
     "English": {
       "total": 147,
-      "working": 132,
+      "working": 133,
       "hd": 59
     },
     "Gujarati": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 717,
-      "working": 633,
+      "working": 635,
       "hd": 233
     },
     "Kannada": {
@@ -90,7 +90,7 @@
     "Tamil": {
       "total": 162,
       "working": 140,
-      "hd": 65
+      "hd": 67
     },
     "Telugu": {
       "total": 182,
@@ -99,7 +99,7 @@
     },
     "Urdu": {
       "total": 21,
-      "working": 18,
+      "working": 19,
       "hd": 6
     }
   },
@@ -158,11 +158,6 @@
       "name": "Aakaash Aath (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Aastha (576p)",
-      "url": "https://fta.ektv.in/live/338/master.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "ABN Andhra Jyoti (720p)",
@@ -317,11 +312,6 @@
     {
       "name": "DD Arun Prabha (576p)",
       "url": "https://fta.ektv.in/live/203/master.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "DD Kashir (576p)",
-      "url": "https://fta.ektv.in/live/248/master.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -600,11 +590,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Khushboo Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Knock Bhakti (1080p)",
       "url": "https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8",
       "reason": "URLError"
@@ -647,11 +632,6 @@
     {
       "name": "Manoranjan TV (576p)",
       "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Manoranjan TV (576p)",
-      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -742,6 +722,11 @@
     {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1142,11 +1127,6 @@
     {
       "name": "Vistaar News (576p)",
       "url": "https://vistaarnews.com/livetv-stream/test.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Zainabia Channel",
-      "url": "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8",
       "reason": "HTTP 404"
     },
     {
