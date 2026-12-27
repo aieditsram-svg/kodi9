@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26 22:57 UTC",
-  "fingerprint": "720180dae26eff452dfb6547c6483d79",
-  "total": 1837,
-  "working": 1621,
-  "in_grace_period": 30,
-  "dead": 216,
+  "updated_at": "2026-12-27 02:17 UTC",
+  "fingerprint": "efa042a9044df662d33acafb03829152",
+  "total": 1842,
+  "working": 1622,
+  "in_grace_period": 20,
+  "dead": 220,
   "hd_channels": 644,
   "languages": {
     "Assamese": {
@@ -13,9 +13,9 @@
       "hd": 14
     },
     "Bengali": {
-      "total": 100,
-      "working": 87,
-      "hd": 45
+      "total": 101,
+      "working": 88,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -35,11 +35,11 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 16
+      "hd": 17
     },
     "Hindi": {
-      "total": 717,
-      "working": 636,
+      "total": 720,
+      "working": 637,
       "hd": 233
     },
     "Kannada": {
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 122,
-      "hd": 50
+      "working": 121,
+      "hd": 49
     },
     "Marathi": {
-      "total": 45,
-      "working": 40,
-      "hd": 17
+      "total": 46,
+      "working": 41,
+      "hd": 18
     },
     "Nepali": {
       "total": 6,
@@ -74,7 +74,7 @@
     },
     "Other": {
       "total": 26,
-      "working": 20,
+      "working": 19,
       "hd": 12
     },
     "Punjabi": {
@@ -630,6 +630,11 @@
       "reason": "HTTP 400"
     },
     {
+      "name": "Malappuram Cable Vision (1080p)",
+      "url": "http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Manoranjan TV (576p)",
       "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
       "reason": "HTTP 404"
@@ -720,13 +725,13 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "News 1 India (576p)",
-      "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
+      "name": "Network Payyanur (576p)",
+      "url": "https://live.skystream.in/live/networkpayyanur/index.m3u8",
       "reason": "HTTP 404"
     },
     {
       "name": "News 1 India (576p)",
-      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -965,6 +970,16 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Shemaroo TV (576p)",
+      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -1028,6 +1043,11 @@
       "name": "SVBC 2 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSVBC2TAMIL/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "SVBC 4 (576p)",
+      "url": "https://fta.ektv.in/live/621/master.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Swadesh News (576p)",
