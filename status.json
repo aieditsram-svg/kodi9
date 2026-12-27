@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27 02:17 UTC",
-  "fingerprint": "efa042a9044df662d33acafb03829152",
+  "updated_at": "2026-12-27 08:59 UTC",
+  "fingerprint": "31a1497f4d775c8f8b2626b3fa5e9ee2",
   "total": 1842,
-  "working": 1622,
-  "in_grace_period": 20,
-  "dead": 220,
-  "hd_channels": 644,
+  "working": 1623,
+  "in_grace_period": 23,
+  "dead": 219,
+  "hd_channels": 648,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 101,
-      "working": 88,
-      "hd": 44
+      "working": 87,
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -29,7 +29,7 @@
     },
     "English": {
       "total": 147,
-      "working": 133,
+      "working": 132,
       "hd": 59
     },
     "Gujarati": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 720,
-      "working": 637,
+      "working": 635,
       "hd": 233
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 147,
-      "working": 121,
-      "hd": 49
+      "working": 124,
+      "hd": 52
     },
     "Marathi": {
       "total": 46,
@@ -74,7 +74,7 @@
     },
     "Other": {
       "total": 26,
-      "working": 19,
+      "working": 20,
       "hd": 12
     },
     "Punjabi": {
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 162,
-      "working": 139,
+      "working": 140,
       "hd": 67
     },
     "Telugu": {
@@ -99,7 +99,7 @@
     },
     "Urdu": {
       "total": 21,
-      "working": 19,
+      "working": 18,
       "hd": 6
     }
   },
@@ -213,6 +213,11 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "B4U Kadak (576p)",
+      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "B4U Music (576p)",
@@ -490,11 +495,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Hosanna TV (720p)",
-      "url": "https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8",
-      "reason": "URLError"
-    },
-    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -580,11 +580,6 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "Kerala Today TV (1080p)",
-      "url": "https://live.skystream.in/live/krlatoday/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Kerala Vision (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKERALAVISION/index.m3u8",
       "reason": "HTTP 403"
@@ -630,13 +625,13 @@
       "reason": "HTTP 400"
     },
     {
-      "name": "Malappuram Cable Vision (1080p)",
-      "url": "http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8",
+      "name": "Manoranjan TV (576p)",
+      "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
       "reason": "HTTP 404"
     },
     {
       "name": "Manoranjan TV (576p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANTV/index.m3u8",
+      "url": "https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -725,11 +720,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Network Payyanur (576p)",
-      "url": "https://live.skystream.in/live/networkpayyanur/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
@@ -798,11 +788,6 @@
       "name": "Peppers TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Powervision TV (576p)",
@@ -928,6 +913,11 @@
       "name": "Sangeet Bangla (576p)",
       "url": "http://103.165.93.31:8095/sangeetBangla/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sangeet Marathi (576p)",
@@ -1142,6 +1132,11 @@
     {
       "name": "Vistaar News (576p)",
       "url": "https://vistaarnews.com/livetv-stream/test.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Zainabia Channel",
+      "url": "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8",
       "reason": "HTTP 404"
     },
     {
