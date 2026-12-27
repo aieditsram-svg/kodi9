@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27 08:59 UTC",
-  "fingerprint": "31a1497f4d775c8f8b2626b3fa5e9ee2",
+  "updated_at": "2026-12-27 15:57 UTC",
+  "fingerprint": "ed71de98d363ae55e565f6a5038dbbb5",
   "total": 1842,
-  "working": 1623,
-  "in_grace_period": 23,
-  "dead": 219,
-  "hd_channels": 648,
+  "working": 1621,
+  "in_grace_period": 11,
+  "dead": 221,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 101,
-      "working": 87,
-      "hd": 45
+      "working": 86,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -30,7 +30,7 @@
     "English": {
       "total": 147,
       "working": 132,
-      "hd": 59
+      "hd": 58
     },
     "Gujarati": {
       "total": 47,
@@ -44,8 +44,8 @@
     },
     "Kannada": {
       "total": 70,
-      "working": 62,
-      "hd": 26
+      "working": 61,
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
@@ -585,6 +585,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Khushboo Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Knock Bhakti (1080p)",
       "url": "https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8",
       "reason": "URLError"
@@ -707,6 +712,11 @@
     {
       "name": "N Vision (1080p)",
       "url": "https://ipcloud.live/nvision/nvisionhd/index.m3u8",
+      "reason": "TimeoutError"
+    },
+    {
+      "name": "Namma Bangalore (1080p)",
+      "url": "https://stream.ottlive.co.in/nammatv/index.m3u8",
       "reason": "TimeoutError"
     },
     {
