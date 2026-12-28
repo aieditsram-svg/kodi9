@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28 00:05 UTC",
-  "fingerprint": "2b83a846a259fdbfb9a436885b784f9a",
-  "total": 1842,
-  "working": 1628,
-  "in_grace_period": 30,
-  "dead": 214,
-  "hd_channels": 645,
+  "updated_at": "2026-12-28 06:06 UTC",
+  "fingerprint": "bae4587aa6e1cfabe440b1055ae82a75",
+  "total": 1835,
+  "working": 1625,
+  "in_grace_period": 87,
+  "dead": 210,
+  "hd_channels": 638,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -13,9 +13,9 @@
       "hd": 14
     },
     "Bengali": {
-      "total": 101,
-      "working": 88,
-      "hd": 43
+      "total": 100,
+      "working": 87,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -28,9 +28,9 @@
       "hd": 1
     },
     "English": {
-      "total": 147,
-      "working": 132,
-      "hd": 58
+      "total": 146,
+      "working": 131,
+      "hd": 56
     },
     "Gujarati": {
       "total": 47,
@@ -38,9 +38,9 @@
       "hd": 17
     },
     "Hindi": {
-      "total": 720,
-      "working": 639,
-      "hd": 232
+      "total": 715,
+      "working": 636,
+      "hd": 231
     },
     "Kannada": {
       "total": 70,
@@ -55,12 +55,12 @@
     "Malayalam": {
       "total": 147,
       "working": 124,
-      "hd": 52
+      "hd": 51
     },
     "Marathi": {
-      "total": 46,
+      "total": 45,
       "working": 41,
-      "hd": 18
+      "hd": 17
     },
     "Nepali": {
       "total": 6,
@@ -79,7 +79,7 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 148,
+      "working": 149,
       "hd": 54
     },
     "Santali": {
@@ -90,12 +90,12 @@
     "Tamil": {
       "total": 162,
       "working": 140,
-      "hd": 67
+      "hd": 66
     },
     "Telugu": {
       "total": 182,
       "working": 160,
-      "hd": 62
+      "hd": 59
     },
     "Urdu": {
       "total": 21,
@@ -115,34 +115,14 @@
       "reason": "HTTP 404"
     },
     {
-      "name": "9X Jalwa (1080p)",
-      "url": "https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "9X Jalwa (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H9XJALWA/index.m3u8",
       "reason": "HTTP 403"
     },
     {
-      "name": "9X Jhakaas (1080p)",
-      "url": "https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "9X Jhakaas (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3H9XJHAKAAS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "9X Tashan (1080p)",
-      "url": "https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
-      "name": "9XM (1080p)",
-      "url": "https://wiselp.wiseplayout.com/9XM/master.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "24 News (576p)",
@@ -162,7 +142,7 @@
     {
       "name": "ABN Andhra Jyoti (720p)",
       "url": "https://mumbai-edge.smartplaytv.in/ABNAJ/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "ABP Asmita (576p)",
@@ -255,6 +235,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Bharat Samachar (576p)",
+      "url": "https://tvsen3.aynaott.com/m94BZDYb/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "BRK News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HBRKNEWS/index.m3u8",
       "reason": "HTTP 403"
@@ -342,32 +327,32 @@
     {
       "name": "ETV Cinema HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVCINEMA/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "ETV Life (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVLIFE/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "ETV Music (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVABHIRUCHI/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "ETV Plus HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVPLUS/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "ETV Telangana (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVTG/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "ETV Telugu HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/ETVHD/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "Fakt Marathi (576p)",
@@ -407,7 +392,7 @@
     {
       "name": "Food Food (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/FoodFood/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Food Food (576p)",
@@ -477,7 +462,7 @@
     {
       "name": "HMTV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/HMTV/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "HNN 24x7 (576p)",
@@ -512,7 +497,7 @@
     {
       "name": "INews (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/INews/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "INews (576p)",
@@ -557,7 +542,7 @@
     {
       "name": "Kanak News (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/kanaknews/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "Kappa TV (576p)",
@@ -647,7 +632,7 @@
     {
       "name": "MBC TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/MBCTV/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "ME24 Tamil (720p)",
@@ -807,7 +792,7 @@
     {
       "name": "Public Music (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/publicmusickannada/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Punjabi TV (576p)",
@@ -907,7 +892,7 @@
     {
       "name": "Sansad TV 1 HD (1080p)",
       "url": "https://mumbai-edge.smartplaytv.in/Sansad1/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Sarv Dharam Sangam (720p)",
@@ -1032,7 +1017,7 @@
     {
       "name": "Tarang TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/tarang/index.m3u8",
-      "reason": "TimeoutError"
+      "reason": "URLError"
     },
     {
       "name": "Thanima (1080p)",
@@ -1080,11 +1065,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "UP NOW (720p)",
-      "url": "http://45.122.122.61:8080/UPNOW/video.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "Valam TV Dayro (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HVALAMDAIRO/index.m3u8",
       "reason": "HTTP 403"
@@ -1092,7 +1072,7 @@
     {
       "name": "Vasanth TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/VasanthTV/index.m3u8",
-      "reason": "HTTP 404"
+      "reason": "URLError"
     },
     {
       "name": "VCV (720p) [Not 24/7]",
