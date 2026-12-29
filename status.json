@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29 15:58 UTC",
-  "fingerprint": "1670a7e13b3932d34ee0329fe3fbd4f1",
+  "updated_at": "2026-12-29 22:02 UTC",
+  "fingerprint": "86ab8f224f9c93ff9f05a8e8dab8ada5",
   "total": 1839,
-  "working": 1628,
-  "in_grace_period": 26,
-  "dead": 211,
-  "hd_channels": 648,
+  "working": 1625,
+  "in_grace_period": 20,
+  "dead": 214,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 87,
-      "hd": 45
+      "working": 86,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 153,
-      "working": 139,
-      "hd": 60
+      "working": 138,
+      "hd": 58
     },
     "Gujarati": {
       "total": 47,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 642,
-      "hd": 236
+      "working": 640,
+      "hd": 235
     },
     "Kannada": {
       "total": 70,
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 123,
-      "hd": 51
+      "working": 122,
+      "hd": 50
     },
     "Marathi": {
       "total": 45,
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 165,
-      "working": 143,
+      "working": 144,
       "hd": 68
     },
     "Telugu": {
@@ -173,11 +173,6 @@
       "name": "Andy Haryana (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Angel TV (720p)",
-      "url": "https://mumbai-edge.smartplaytv.in/AngelTV/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Asianet Cinema (576p)",
@@ -460,6 +455,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "HSTV (720p)",
+      "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
+      "reason": "HTTP 504"
+    },
+    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -563,6 +563,11 @@
       "name": "Kolkata TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HKOLKATATV/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Kolkata TV (576p)",
+      "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Laxmi TV Gujarati (576p)",
@@ -775,6 +780,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Periyar Vision (1080p)",
+      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
+      "reason": "HTTP 503"
+    },
+    {
       "name": "Powervision TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPOWERVISION/index.m3u8",
       "reason": "HTTP 403"
@@ -983,6 +993,11 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "SRK TV (1080p)",
+      "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sun Surya HD (1080p)",
