@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29 22:02 UTC",
-  "fingerprint": "86ab8f224f9c93ff9f05a8e8dab8ada5",
-  "total": 1839,
-  "working": 1625,
-  "in_grace_period": 20,
-  "dead": 214,
-  "hd_channels": 644,
+  "updated_at": "2026-12-30 02:36 UTC",
+  "fingerprint": "0bcc7f9b57021cbfca420d69db37d0cc",
+  "total": 1838,
+  "working": 1622,
+  "in_grace_period": 14,
+  "dead": 216,
+  "hd_channels": 645,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -30,7 +30,7 @@
     "English": {
       "total": 153,
       "working": 138,
-      "hd": 58
+      "hd": 59
     },
     "Gujarati": {
       "total": 47,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 640,
-      "hd": 235
+      "working": 638,
+      "hd": 234
     },
     "Kannada": {
       "total": 70,
@@ -54,13 +54,13 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 122,
-      "hd": 50
+      "working": 124,
+      "hd": 52
     },
     "Marathi": {
-      "total": 45,
-      "working": 41,
-      "hd": 17
+      "total": 44,
+      "working": 40,
+      "hd": 16
     },
     "Nepali": {
       "total": 6,
@@ -69,7 +69,7 @@
     },
     "Odia": {
       "total": 33,
-      "working": 28,
+      "working": 26,
       "hd": 11
     },
     "Other": {
@@ -303,6 +303,11 @@
       "name": "Dhool TV (576p)",
       "url": "https://fta.ektv.in/live/631/master.m3u8",
       "reason": "HTTP 404"
+    },
+    {
+      "name": "Ekamra Bharat Odia (400p)",
+      "url": "https://live.ekamraott.com/bharat/bharat/index.m3u8",
+      "reason": "TimeoutError"
     },
     {
       "name": "Enterr 10 Bangla (576p)",
@@ -597,7 +602,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "HTTP 400"
+      "reason": "URLError"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -705,6 +710,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Network 10 (576p)",
+      "url": "https://tvsen6.aynaott.com/3Cb2WLFz/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
       "reason": "HTTP 404"
@@ -765,6 +775,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "One Paschima (400p)",
+      "url": "https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Only Bharat (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8",
       "reason": "HTTP 403"
@@ -778,11 +793,6 @@
       "name": "Peppers TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Periyar Vision (1080p)",
-      "url": "https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8",
-      "reason": "HTTP 503"
     },
     {
       "name": "Powervision TV (576p)",
@@ -803,6 +813,11 @@
       "name": "Pratham News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HPRATHAMNEWS/index.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "Prime News (1080p)",
+      "url": "https://stream.ottlive.co.in/primenews/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Prime News (576p)",
@@ -998,11 +1013,6 @@
       "name": "SRK TV (1080p)",
       "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "Sun Surya HD (1080p)",
-      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
-      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
