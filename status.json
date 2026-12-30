@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30 09:51 UTC",
-  "fingerprint": "6f950479a84ad465680bbe2464422f5d",
+  "updated_at": "2026-12-30 17:20 UTC",
+  "fingerprint": "a2424663b35ef95a7343d297122f2c20",
   "total": 1838,
   "working": 1621,
-  "in_grace_period": 14,
+  "in_grace_period": 68,
   "dead": 217,
-  "hd_channels": 644,
+  "hd_channels": 649,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,7 +14,7 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 86,
+      "working": 85,
       "hd": 45
     },
     "Bhojpuri": {
@@ -29,23 +29,23 @@
     },
     "English": {
       "total": 153,
-      "working": 138,
-      "hd": 59
+      "working": 139,
+      "hd": 60
     },
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 16
+      "hd": 18
     },
     "Hindi": {
       "total": 721,
       "working": 639,
-      "hd": 234
+      "hd": 237
     },
     "Kannada": {
       "total": 70,
       "working": 62,
-      "hd": 26
+      "hd": 25
     },
     "Konkani": {
       "total": 3,
@@ -89,13 +89,13 @@
     },
     "Tamil": {
       "total": 165,
-      "working": 143,
+      "working": 144,
       "hd": 68
     },
     "Telugu": {
       "total": 183,
       "working": 161,
-      "hd": 62
+      "hd": 63
     },
     "Urdu": {
       "total": 21,
@@ -465,11 +465,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "HSTV (720p)",
-      "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
@@ -725,6 +720,11 @@
       "reason": "HTTP 404"
     },
     {
+      "name": "News 1 India (576p)",
+      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "News 1st (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HNEWS1STKANNADA/index.m3u8",
       "reason": "HTTP 403"
@@ -777,11 +777,6 @@
     {
       "name": "Non Stop Bharat (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8",
-      "reason": "HTTP 403"
-    },
-    {
-      "name": "OM TV (576p)",
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -930,6 +925,11 @@
       "reason": "URLError"
     },
     {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Sangeet Marathi (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8",
       "reason": "HTTP 403"
@@ -942,7 +942,7 @@
     {
       "name": "Sarv Dharam Sangam (720p)",
       "url": "https://live.castmaxcloud.com/live/sdsangam2.m3u8",
-      "reason": "TimeoutError"
+      "reason": "HTTP 404"
     },
     {
       "name": "Sathiyam TV (576p)",
