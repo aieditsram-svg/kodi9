@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30 02:36 UTC",
-  "fingerprint": "0bcc7f9b57021cbfca420d69db37d0cc",
+  "updated_at": "2026-12-30 09:51 UTC",
+  "fingerprint": "6f950479a84ad465680bbe2464422f5d",
   "total": 1838,
-  "working": 1622,
+  "working": 1621,
   "in_grace_period": 14,
-  "dead": 216,
-  "hd_channels": 645,
+  "dead": 217,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 86,
-      "hd": 44
+      "hd": 45
     },
     "Bhojpuri": {
       "total": 32,
@@ -35,11 +35,11 @@
     "Gujarati": {
       "total": 47,
       "working": 42,
-      "hd": 17
+      "hd": 16
     },
     "Hindi": {
       "total": 721,
-      "working": 638,
+      "working": 639,
       "hd": 234
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 124,
-      "hd": 52
+      "working": 123,
+      "hd": 51
     },
     "Marathi": {
       "total": 44,
@@ -89,7 +89,7 @@
     },
     "Tamil": {
       "total": 165,
-      "working": 144,
+      "working": 143,
       "hd": 68
     },
     "Telugu": {
@@ -267,6 +267,11 @@
     {
       "name": "Chintpurni Live (360p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HCHINTPURNILIVE/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "City Channel HD (1080p)",
+      "url": "https://live.skystream.in/live/citytv2924/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -462,7 +467,7 @@
     {
       "name": "HSTV (720p)",
       "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
-      "reason": "HTTP 504"
+      "reason": "TimeoutError"
     },
     {
       "name": "IBC 24 (576p)",
@@ -602,7 +607,7 @@
     {
       "name": "Mahimai TV (576p)",
       "url": "https://mahimai.iptelevision.live/mahimaitv/video.m3u8",
-      "reason": "URLError"
+      "reason": "HTTP 400"
     },
     {
       "name": "Manoranjan TV (576p)",
@@ -772,6 +777,11 @@
     {
       "name": "Non Stop Bharat (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8",
+      "reason": "HTTP 403"
+    },
+    {
+      "name": "OM TV (576p)",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8",
       "reason": "HTTP 403"
     },
     {
@@ -1038,11 +1048,6 @@
       "name": "T News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HTNEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Taaza TV (576p)",
-      "url": "https://tvsen3.aynaott.com/yRMLky2j/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Taaza TV (576p)",
