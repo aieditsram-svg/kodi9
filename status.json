@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31 18:14 UTC",
-  "fingerprint": "51733aed797b394bd4476e66b80a103a",
+  "updated_at": "2026-12-31 23:39 UTC",
+  "fingerprint": "7543573f1a5b0bcf7f834f223e38a7b0",
   "total": 1838,
   "working": 1617,
-  "in_grace_period": 20,
+  "in_grace_period": 24,
   "dead": 221,
-  "hd_channels": 646,
+  "hd_channels": 644,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -15,7 +15,7 @@
     "Bengali": {
       "total": 100,
       "working": 84,
-      "hd": 45
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -39,13 +39,13 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 637,
+      "working": 638,
       "hd": 236
     },
     "Kannada": {
       "total": 70,
       "working": 61,
-      "hd": 25
+      "hd": 24
     },
     "Konkani": {
       "total": 3,
@@ -94,7 +94,7 @@
     },
     "Telugu": {
       "total": 183,
-      "working": 161,
+      "working": 160,
       "hd": 62
     },
     "Urdu": {
@@ -565,11 +565,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Khushboo Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Knock Bhakti (1080p)",
       "url": "https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8",
       "reason": "URLError"
@@ -665,6 +660,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "Metro TV (1080p)",
+      "url": "https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "MH One Movies (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8",
       "reason": "HTTP 403"
@@ -722,11 +722,6 @@
     {
       "name": "News 1 India (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "News 1 India (576p)",
-      "url": "https://tvsen6.aynaott.com/TaVfw58T/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -855,11 +850,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Q TV (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/3PjZZahm/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "R Plus (768p)",
       "url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8",
       "reason": "HTTP 404"
@@ -933,6 +923,11 @@
       "name": "Sangeet Bangla (576p)",
       "url": "http://103.165.93.31:8095/sangeetBangla/index.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "Sangeet Bangla (576p) [Geo-blocked]",
+      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sangeet Marathi (576p)",
@@ -1033,6 +1028,11 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "STV Haryana News (576p)",
+      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "Sun Surya HD (1080p)",
