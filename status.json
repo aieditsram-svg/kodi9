@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02 08:01 UTC",
-  "fingerprint": "bc1e2106e849150f1580acc68d07cc73",
+  "updated_at": "2027-01-02 15:15 UTC",
+  "fingerprint": "8e94db5d373229acf3d22b4d345a0a7a",
   "total": 1838,
-  "working": 1622,
-  "in_grace_period": 16,
-  "dead": 216,
-  "hd_channels": 646,
+  "working": 1623,
+  "in_grace_period": 14,
+  "dead": 215,
+  "hd_channels": 647,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 642,
+      "working": 640,
       "hd": 236
     },
     "Kannada": {
@@ -54,8 +54,8 @@
     },
     "Malayalam": {
       "total": 148,
-      "working": 122,
-      "hd": 51
+      "working": 123,
+      "hd": 52
     },
     "Marathi": {
       "total": 44,
@@ -69,7 +69,7 @@
     },
     "Odia": {
       "total": 33,
-      "working": 26,
+      "working": 28,
       "hd": 11
     },
     "Other": {
@@ -155,6 +155,11 @@
       "reason": "HTTP 403"
     },
     {
+      "name": "All Time Movies (576p)",
+      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
       "name": "Amrita TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlAMRITATV/index.m3u8",
       "reason": "HTTP 403"
@@ -193,6 +198,11 @@
       "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
       "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "reason": "HTTP 403"
+    },
+    {
+      "name": "B4U Kadak (576p)",
+      "url": "https://tvsen3.aynaott.com/X9E6bxg3/index.m3u8",
+      "reason": "HTTP 404"
     },
     {
       "name": "B4U Music (576p)",
@@ -243,11 +253,6 @@
       "name": "CC NET (1080p)",
       "url": "https://live.skystream.in/live/ccnet7082/index.m3u8",
       "reason": "TimeoutError"
-    },
-    {
-      "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
-      "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "CCV (480p)",
@@ -303,11 +308,6 @@
       "name": "Dhool TV (576p)",
       "url": "https://fta.ektv.in/live/631/master.m3u8",
       "reason": "HTTP 404"
-    },
-    {
-      "name": "Ekamra Bharat Odia (400p)",
-      "url": "https://live.ekamraott.com/bharat/bharat/index.m3u8",
-      "reason": "TimeoutError"
     },
     {
       "name": "Enterr 10 Bangla (576p)",
@@ -753,11 +753,6 @@
       "name": "Non Stop Bharat (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "One Paschima (400p)",
-      "url": "https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Only Bharat (576p)",
