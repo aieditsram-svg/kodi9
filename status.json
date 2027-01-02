@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02 15:15 UTC",
-  "fingerprint": "8e94db5d373229acf3d22b4d345a0a7a",
+  "updated_at": "2027-01-02 20:06 UTC",
+  "fingerprint": "3e9d39d1545ba5e2780dbabc01593c3a",
   "total": 1838,
-  "working": 1623,
-  "in_grace_period": 14,
-  "dead": 215,
+  "working": 1625,
+  "in_grace_period": 13,
+  "dead": 213,
   "hd_channels": 647,
   "languages": {
     "Assamese": {
@@ -39,7 +39,7 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 640,
+      "working": 642,
       "hd": 236
     },
     "Kannada": {
@@ -153,11 +153,6 @@
       "name": "AKD Calcutta News (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HAKDCALCUTTANEWS/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "All Time Movies (576p)",
-      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "Amrita TV (576p)",
@@ -950,16 +945,6 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen3.aynaott.com/27jCLCUX/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Shubh Cinema TV (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HSHUBHCINEMA/index.m3u8",
       "reason": "HTTP 403"
@@ -1008,6 +993,16 @@
       "name": "Spondon (1080p)",
       "url": "https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8",
       "reason": "URLError"
+    },
+    {
+      "name": "STV Haryana News (576p)",
+      "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "Sun Surya HD (1080p)",
+      "url": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+      "reason": "HTTP 403"
     },
     {
       "name": "Suriyan TV (576p)",
@@ -1097,11 +1092,6 @@
     {
       "name": "Vasanth TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/VasanthTV/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "VBC News (1080p)",
-      "url": "https://live.skystream.in/live/vbcthdpza/index.m3u8",
       "reason": "HTTP 404"
     },
     {
