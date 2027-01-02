@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02 01:25 UTC",
-  "fingerprint": "3232b75e5c7ef67fb1312276c994ca89",
+  "updated_at": "2027-01-02 08:01 UTC",
+  "fingerprint": "bc1e2106e849150f1580acc68d07cc73",
   "total": 1838,
-  "working": 1615,
-  "in_grace_period": 17,
-  "dead": 223,
-  "hd_channels": 640,
+  "working": 1622,
+  "in_grace_period": 16,
+  "dead": 216,
+  "hd_channels": 646,
   "languages": {
     "Assamese": {
       "total": 44,
@@ -14,8 +14,8 @@
     },
     "Bengali": {
       "total": 100,
-      "working": 84,
-      "hd": 43
+      "working": 85,
+      "hd": 44
     },
     "Bhojpuri": {
       "total": 32,
@@ -29,8 +29,8 @@
     },
     "English": {
       "total": 153,
-      "working": 138,
-      "hd": 58
+      "working": 139,
+      "hd": 59
     },
     "Gujarati": {
       "total": 47,
@@ -39,8 +39,8 @@
     },
     "Hindi": {
       "total": 721,
-      "working": 639,
-      "hd": 233
+      "working": 642,
+      "hd": 236
     },
     "Kannada": {
       "total": 70,
@@ -55,7 +55,7 @@
     "Malayalam": {
       "total": 148,
       "working": 122,
-      "hd": 52
+      "hd": 51
     },
     "Marathi": {
       "total": 44,
@@ -79,8 +79,8 @@
     },
     "Punjabi": {
       "total": 160,
-      "working": 144,
-      "hd": 51
+      "working": 147,
+      "hd": 54
     },
     "Santali": {
       "total": 2,
@@ -217,11 +217,6 @@
     {
       "name": "Bhakti Play (1080p)",
       "url": "https://onetakemedia.vgcdn.net/vglive-sk-548610/playlist.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Bharat AtoZ (720p)",
-      "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -465,19 +460,9 @@
       "reason": "HTTP 403"
     },
     {
-      "name": "HSTV (720p)",
-      "url": "https://live.castmaxcloud.com/live/hstv.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "IBC 24 (576p)",
       "url": "https://mumt03.tangotv.in/Dsly5z3HC10/index.m3u8",
       "reason": "HTTP 403"
-    },
-    {
-      "name": "Ind 24 (720p)",
-      "url": "https://livestream.jswk.online/ind24/live/index.m3u8",
-      "reason": "HTTP 404"
     },
     {
       "name": "India News (576p)",
@@ -552,11 +537,6 @@
     {
       "name": "KBC News (1080p)",
       "url": "https://stream.ottlive.co.in/kbcnews/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "KCN Kasargod (576p)",
-      "url": "https://live.skystream.in/live/kcnksrgod/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -835,16 +815,6 @@
       "reason": "TimeoutError"
     },
     {
-      "name": "Punjabi Music HD (720p)",
-      "url": "https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Punjabi TV (720p)",
-      "url": "https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8",
-      "reason": "TimeoutError"
-    },
-    {
       "name": "Punjabi TV (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlPUNJABITV/index.m3u8",
       "reason": "HTTP 403"
@@ -945,11 +915,6 @@
       "reason": "URLError"
     },
     {
-      "name": "Sangeet Bangla (576p) [Geo-blocked]",
-      "url": "https://tvsen6.aynaott.com/hT5jHczt/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
       "name": "Sangeet Marathi (576p)",
       "url": "https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8",
       "reason": "HTTP 403"
@@ -997,11 +962,6 @@
     {
       "name": "Shemaroo TV (576p)",
       "url": "https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8",
-      "reason": "HTTP 404"
-    },
-    {
-      "name": "Shree Hazur Sahibji (720p)",
-      "url": "https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8",
       "reason": "HTTP 404"
     },
     {
@@ -1142,6 +1102,11 @@
     {
       "name": "Vasanth TV (576p)",
       "url": "https://mumbai-edge.smartplaytv.in/VasanthTV/index.m3u8",
+      "reason": "HTTP 404"
+    },
+    {
+      "name": "VBC News (1080p)",
+      "url": "https://live.skystream.in/live/vbcthdpza/index.m3u8",
       "reason": "HTTP 404"
     },
     {
